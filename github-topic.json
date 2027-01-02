@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T06:22:18.618Z",
-  "count": 13429,
+  "updated": "2027-01-02T15:22:23.577Z",
+  "count": 13363,
   "categories": {
     "github-discovery": {
       "en": "GitHub community",
@@ -8,24 +8,6 @@
     }
   },
   "plugins": [
-    {
-      "name": "dsh-grantwrite-patch",
-      "owner": "0-v-0",
-      "url": "https://github.com/0-v-0/dsh-grantwrite-patch",
-      "category": "github-discovery",
-      "description": {
-        "en": "Windows sandbox ACL-repair plugin for DeepSeek Harness (dsh) — fix the grantWrite failure (SetNamedSecurityInfoW Win32 5) and retry the command invisibly"
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-grantwrite-patch@0.1.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "dsh-grantwrite-patch",
-      "version": "0.1.0"
-    },
     {
       "name": "dsh-deepshub",
       "owner": "01Virex",
@@ -509,22 +491,6 @@
       },
       "npm": "dsh-fx-marquee",
       "version": "0.1.1"
-    },
-    {
-      "name": "dsh-openpeon",
-      "owner": "0w0miki",
-      "url": "https://github.com/0w0miki/dsh-openpeon",
-      "category": "github-discovery",
-      "description": {
-        "en": "CESP/OpenPeon sound packs and browser notifications for DeepSeek Harness — browse and install packs from the PeonPing registry, pick one in the settings UI, and hear and see coding events with in-app toast and native notification."
-      },
-      "stars": 0,
-      "added": "2026-12-21",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-21T05:43:20.301Z"
-      }
     },
     {
       "name": "dsh-feishu",
@@ -1304,6 +1270,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2027-01-01T12:51:43.858Z"
+      }
+    },
+    {
+      "name": "@local/dsh-theme-skins",
+      "owner": "123WE-glitch",
+      "url": "https://github.com/123WE-glitch/dsh-theme-skins",
+      "category": "github-discovery",
+      "description": {
+        "en": "Four curated color skins for the DeepSeek Harness Web UI — Aurora, Night Flight, Nordfjord and Sakura — switchable in Settings › General."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -3453,6 +3435,22 @@
       }
     },
     {
+      "name": "dsh-knowledge",
+      "owner": "2994650874-coder",
+      "url": "https://github.com/2994650874-coder/dsh-knowledge",
+      "category": "github-discovery",
+      "description": {
+        "en": "Cherry Studio-style knowledge base system for DeepSeek Harness (DSH): bases, documents, chunking, embeddings (OpenAI-compatible / Ollama / local / lexical fallback), retrieval, model-facing tools, and a browser management panel"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-web-notification",
       "owner": "2h0n",
       "url": "https://github.com/2h0n/dsh-web-notification",
@@ -3582,6 +3580,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-10-18T18:39:34.063Z"
+      }
+    },
+    {
+      "name": "dsh-file-hub",
+      "owner": "311miaowa",
+      "url": "https://github.com/311miaowa/DSH-File-Hub",
+      "category": "github-discovery",
+      "description": {
+        "en": "A local, read-only file center for DeepSeek Harness: files grouped by conversation, global keyword search, and stable source references for reprocessing."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -4025,58 +4039,6 @@
       "version": "0.1.1"
     },
     {
-      "name": "dsh-ai-arcade",
-      "owner": "439436269-ctrl",
-      "url": "https://github.com/439436269-ctrl/dsh-ai-arcade",
-      "category": "github-discovery",
-      "description": {
-        "en": "[DSH 0.4.0-alpha.1 ✓] AI 街机厅：在 DSH 界面里玩游戏，模型负责「想」、本地引擎负责「动」——含双脑贪吃蛇与中国象棋。"
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-ai-arcade@0.1.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      },
-      "npm": "dsh-ai-arcade",
-      "version": "0.1.4"
-    },
-    {
-      "name": "dsh-peak-runner",
-      "owner": "439436269-ctrl",
-      "url": "https://github.com/439436269-ctrl/dsh-peak-runner",
-      "category": "github-discovery",
-      "description": {
-        "en": "[DSH 0.3.0-rc.3 ✓] DeepSeek 峰谷价感知的任务执行器：平价时段跑 deepseek-flash 任务批，峰价前挂定时任务推迟到下一个平价时段执行。"
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      }
-    },
-    {
-      "name": "dsh-video-pipeline",
-      "owner": "439436269-ctrl",
-      "url": "https://github.com/439436269-ctrl/dsh-video-pipeline",
-      "category": "github-discovery",
-      "description": {
-        "en": "[DSH 0.4.0-alpha.1 ✓] 短视频流水线 skill 包：把一条「编排 skill + 原子 skill」的 AI 短剧生产流水线（TTS 读音校正、文生图/文生视频、图片运镜、成片合成、封面、成片核验、多平台发布）作为内置 skill 装进 DeepSeek Harness，装完即出现在 agent 的技能目录里。Bundled skill pack for DSH: one orchestration skill plus its atomic production skills, shipped inside the plugin and served through a built-in skill provider."
-      },
-      "stars": 9,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-video-pipeline@0.1.6",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "dsh-video-pipeline",
-      "version": "0.1.6"
-    },
-    {
       "name": "dsh-study-planner",
       "owner": "4399Accelerator",
       "url": "https://github.com/4399Accelerator/dsh-study-planner",
@@ -4281,6 +4243,22 @@
       },
       "npm": "dsh-plugin-hot-toggle",
       "version": "0.1.4"
+    },
+    {
+      "name": "dsh-windows-notify",
+      "owner": "528085390",
+      "url": "https://github.com/528085390/dsh-windows-notify",
+      "category": "github-discovery",
+      "description": {
+        "en": "Windows toast notification when a DeepSeek Harness agent turn finishes, with a settings-page switch."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-splash-screen",
@@ -7485,6 +7463,24 @@
       "version": "0.2.0"
     },
     {
+      "name": "dsh-progress-rules",
+      "owner": "Adamaik",
+      "url": "https://github.com/Adamaik/dsh-progress-rules",
+      "category": "github-discovery",
+      "description": {
+        "en": "DeepSeek Harness bundle plugin: a process-discipline system-prompt section plus a deterministic nudge that makes agents narrate progress between silent tool steps."
+      },
+      "stars": 46,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-progress-rules@0.2.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-progress-rules",
+      "version": "0.2.1"
+    },
+    {
       "name": "@adamcjm/dsh-genui-bugfix",
       "owner": "adamcjm",
       "url": "https://github.com/adamcjm/dsh-genui-bugfix",
@@ -7501,42 +7497,6 @@
       },
       "npm": "@adamcjm/dsh-genui-bugfix",
       "version": "0.1.0"
-    },
-    {
-      "name": "@adamcjm/dsh-memo",
-      "owner": "adamcjm",
-      "url": "https://github.com/adamcjm/dsh-memo",
-      "category": "github-discovery",
-      "description": {
-        "en": "Memo plugin for DeepSeek Harness: sidebar quick capture, local SQLite storage, private GitHub repo sync, and image/screenshot support."
-      },
-      "stars": 0,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add @adamcjm/dsh-memo@0.3.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T05:15:50.559Z"
-      },
-      "npm": "@adamcjm/dsh-memo",
-      "version": "0.3.0"
-    },
-    {
-      "name": "dsh-window-drag-probe",
-      "owner": "adamcjm",
-      "url": "https://github.com/adamcjm/dsh-window-drag-probe",
-      "category": "github-discovery",
-      "description": {
-        "en": "窗口拖动：窗口一加载就在顶部自动装好一条可拖拽带（本机 macOS 拖不动窗口的解法），并从插件页提供按钮打开面板读取 computed app-region、recall 标记与窗口位移（deepseek-harness discussion #9112）。"
-      },
-      "stars": 0,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-window-drag-probe@0.8.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T23:03:33.838Z"
-      },
-      "npm": "dsh-window-drag-probe",
-      "version": "0.8.0"
     },
     {
       "name": "dsh-tonghuashun",
@@ -10699,42 +10659,6 @@
       }
     },
     {
-      "name": "@alfredhuang211/dsh-codex-session",
-      "owner": "alfredhuang211",
-      "url": "https://github.com/alfredhuang211/dsh-codex-session",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH desktop plugin: choose a DSH-default or Codex session when creating a session. Codex sessions keep the DSH agent loop, tools and UI, but are served by the locally authenticated Codex App Server."
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @alfredhuang211/dsh-codex-session@0.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      },
-      "npm": "@alfredhuang211/dsh-codex-session",
-      "version": "0.1.1"
-    },
-    {
-      "name": "@alfredhuang211/dsh-ssh-hosts",
-      "owner": "alfredhuang211",
-      "url": "https://github.com/alfredhuang211/dsh-ssh-hosts",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness 插件：保存多台 SSH 服务器并在 agent 会话中按主机名引用（命令执行 + 远端文件读写），可在设置界面里管理。"
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @alfredhuang211/dsh-ssh-hosts@0.5.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "@alfredhuang211/dsh-ssh-hosts",
-      "version": "0.5.1"
-    },
-    {
       "name": "@alfredhuang211/dsh-webdav-sync",
       "owner": "alfredhuang211",
       "url": "https://github.com/alfredhuang211/dsh-webdav-sync",
@@ -10801,24 +10725,6 @@
         "status": "source-only",
         "checkedAt": "2026-10-29T15:15:37.681Z"
       }
-    },
-    {
-      "name": "@agent-stash/init",
-      "owner": "Alice39s",
-      "url": "https://github.com/Alice39s/agent-stash",
-      "category": "github-discovery",
-      "description": {
-        "en": "Personal Agent Skills and /init plugins for Pi, DeepSeek Harness, Cline, Grok Build, goose, and Aider"
-      },
-      "stars": 24,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @agent-stash/init@1.5.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "@agent-stash/init",
-      "version": "1.5.0"
     },
     {
       "name": "dsh-llm-balance",
@@ -11549,24 +11455,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-29T22:14:44.569Z"
       }
-    },
-    {
-      "name": "dsh-harness-switch",
-      "owner": "AlyceStocking",
-      "url": "https://github.com/AlyceStocking/dsh-harness-switch",
-      "category": "github-discovery",
-      "description": {
-        "en": "Kimi API and per-model harness selection in native DSH sessions"
-      },
-      "stars": 0,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add dsh-harness-switch@0.3.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T19:01:26.750Z"
-      },
-      "npm": "dsh-harness-switch",
-      "version": "0.3.3"
     },
     {
       "name": "@dsh-external/dsh-plugin-updater",
@@ -12861,24 +12749,6 @@
       }
     },
     {
-      "name": "@angela_lwh/dsh-archive-purge",
-      "owner": "Angela-lwh",
-      "url": "https://github.com/Angela-lwh/dsh-archive-purge",
-      "category": "github-discovery",
-      "description": {
-        "en": "Delete action for archived DeepSeek Harness sessions: permanently removes the session log, its Workspace membership, and its archive mark."
-      },
-      "stars": 1,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add @angela_lwh/dsh-archive-purge@1.1.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T20:07:25.317Z"
-      },
-      "npm": "@angela_lwh/dsh-archive-purge",
-      "version": "1.1.0"
-    },
-    {
       "name": "dsh-pdf-reader",
       "owner": "AngelosZou",
       "url": "https://github.com/AngelosZou/dsh-pdf-reader",
@@ -13625,6 +13495,22 @@
       }
     },
     {
+      "name": "dsh-tilda-accounts",
+      "owner": "antonbru",
+      "url": "https://github.com/antonbru/dsh-tilda-accounts",
+      "category": "github-discovery",
+      "description": {
+        "en": "Tilda MCP accounts for DeepSeek Harness: switch the active project from the sidebar, Settings, composer chip, or /tilda."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-message-handoff",
       "owner": "antonkoatl",
       "url": "https://github.com/antonkoatl/dsh-message-handoff",
@@ -14094,22 +13980,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-17T20:35:45.958Z"
-      }
-    },
-    {
-      "name": "@apcamargo/dsh-review",
-      "owner": "apcamargo",
-      "url": "https://github.com/apcamargo/dsh-review",
-      "category": "github-discovery",
-      "description": {
-        "en": "Adds /review and /end-review code-review commands to DeepSeek Harness"
-      },
-      "stars": 0,
-      "added": "2026-12-16",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-16T03:45:31.159Z"
       }
     },
     {
@@ -16007,24 +15877,6 @@
       "version": "0.3.1"
     },
     {
-      "name": "@asun-labs/dsh-plugin-computer-user",
-      "owner": "asun-labs",
-      "url": "https://github.com/asun-labs/dsh-plugin-computer-user",
-      "category": "github-discovery",
-      "description": {
-        "en": "Virtual-desktop computer use for DeepSeek Harness: the agent sees a live snapshot in the right sidebar and its mouse acts on a virtual pointer overlay, so your real desktop and cursor stay yours."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @asun-labs/dsh-plugin-computer-user@0.1.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "@asun-labs/dsh-plugin-computer-user",
-      "version": "0.1.0"
-    },
-    {
       "name": "@asun-labs/dsh-plugin-token-dashboard",
       "owner": "asun-labs",
       "url": "https://github.com/asun-labs/dsh-plugin-token-dashboard",
@@ -16785,22 +16637,6 @@
       }
     },
     {
-      "name": "dsh-hdfs",
-      "owner": "awol2005ex3",
-      "url": "https://github.com/awol2005ex3/dsh-hdfs",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness (dsh) plugin: browse and operate HDFS clusters (HA / Kerberos) through a Rust napi-rs native addon, with a Web client half and agent tools."
-      },
-      "stars": 0,
-      "added": "2026-12-23",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-23T19:01:26.750Z"
-      }
-    },
-    {
       "name": "dsh-sleep-send",
       "owner": "Awu12277",
       "url": "https://github.com/Awu12277/dsh-sleep-send",
@@ -17250,38 +17086,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-09-28T16:46:33.133Z"
-      }
-    },
-    {
-      "name": "dsh-browser",
-      "owner": "azazo1",
-      "url": "https://github.com/azazo1/dsh-browser",
-      "category": "github-discovery",
-      "description": {
-        "en": "不依赖 Chrome 调试协议驱动用户自己的 Google Chrome: 通过 native messaging 让扩展与 dsh 通信, 页面以带编号的文本交给模型, 保留真实 profile 与登录态."
-      },
-      "stars": 1,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      }
-    },
-    {
-      "name": "dsh-prompt-inject",
-      "owner": "azazo1",
-      "url": "https://github.com/azazo1/dsh-prompt-inject",
-      "category": "github-discovery",
-      "description": {
-        "en": "把用户维护的文字块注入 DSH 系统提示词, 默认给出工具调用之间的进度汇报规范"
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-24T11:30:33.025Z"
       }
     },
     {
@@ -19199,6 +19003,22 @@
       }
     },
     {
+      "name": "dsh-channel-credits",
+      "owner": "basaltfold",
+      "url": "https://github.com/basaltfold/dsh-channel-credits",
+      "category": "github-discovery",
+      "description": {
+        "en": "输入框下方统计栏常驻显示渠道积分余额，每轮对话尾部回填本轮积分消耗（数据源 channel-pack usage.badge）"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-tencent-channel-fix",
       "owner": "basaltfold",
       "url": "https://github.com/basaltfold/dsh-tencent-channel-fix",
@@ -21109,24 +20929,6 @@
       }
     },
     {
-      "name": "dsh-plugin-notify-sounds",
-      "owner": "BillCx330",
-      "url": "https://github.com/BillCx330/dsh-plugin-notify-sounds",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness 原生风格提示音插件：需要决策或任务完成时播放提示音，点击系统通知可回到窗口；支持重复提醒、静音时段，以及目标模式下只在最终轮提醒。 · Native-style notification sounds for DeepSeek Harness: a chime when the agent needs your decision or finishes a task, click a system notification to jump back, plus repeat reminders, quiet hours, and goal-mode alerts that wait for the final round."
-      },
-      "stars": 42,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-plugin-notify-sounds@1.9.8",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T20:07:25.317Z"
-      },
-      "npm": "dsh-plugin-notify-sounds",
-      "version": "1.9.8"
-    },
-    {
       "name": "dsh-cache-hit-monitor",
       "owner": "Billwu18",
       "url": "https://github.com/Billwu18/dsh-cache-hit-monitor",
@@ -21465,24 +21267,6 @@
       }
     },
     {
-      "name": "dsh-sandbox-mxc",
-      "owner": "bitsmug",
-      "url": "https://github.com/bitsmug/dsh-sandbox-mxc",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness sandbox provider backed by MXC (Microsoft eXecution Containers): wraps ctx.sandbox.confine() argv as `wxc-exec --config-base64 <policy> -- <command>` on the BaseContainer backend. One runtime dependency (@microsoft/mxc-sdk, for the wxc-exec executable), no kernel patch."
-      },
-      "stars": 2,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-sandbox-mxc@0.3.2",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "dsh-sandbox-mxc",
-      "version": "0.3.2"
-    },
-    {
       "name": "dsh-session-sync",
       "owner": "bitsmug",
       "url": "https://github.com/bitsmug/dsh-session-sync",
@@ -21497,24 +21281,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-08T23:35:43.541Z"
       }
-    },
-    {
-      "name": "dsh-git-plus",
-      "owner": "bitxeno",
-      "url": "https://github.com/bitxeno/dsh-git-plus",
-      "category": "github-discovery",
-      "description": {
-        "en": "dsh panel plugin: sidebar git management — Local Changes / All Commits, branch/tag/stash management, merge with conflict handling."
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-git-plus@0.1.61",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T20:07:25.317Z"
-      },
-      "npm": "dsh-git-plus",
-      "version": "0.1.61"
     },
     {
       "name": "dsh-memorix-panel",
@@ -22031,24 +21797,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-04T13:54:15.780Z"
       }
-    },
-    {
-      "name": "@blksword/dsh-flowus",
-      "owner": "BlkSword",
-      "url": "https://github.com/BlkSword/dsh-flowus",
-      "category": "github-discovery",
-      "description": {
-        "en": "FlowUs for DeepSeek Harness: browser OAuth sign-in against the official FlowUs MCP server, its tools registered as native agent tools, the shipped FlowUs skill, a /flowus command, and a Settings -> FlowUs page."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @blksword/dsh-flowus@0.5.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "@blksword/dsh-flowus",
-      "version": "0.5.0"
     },
     {
       "name": "@blue/dsh-image-model-router",
@@ -23693,24 +23441,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-02T21:37:07.103Z"
       }
-    },
-    {
-      "name": "dsh-question-note",
-      "owner": "buaaflyaway",
-      "url": "https://github.com/buaaflyaway/dsh-question-note",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH ask_user_question enhancement: an optional per-option note beside the selection, plus a deadline on every question so an absent user cannot block the turn (default 10 minutes, the model may set it)."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-question-note@0.4.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "dsh-question-note",
-      "version": "0.4.1"
     },
     {
       "name": "dsh-openai-codex",
@@ -29483,6 +29213,24 @@
       }
     },
     {
+      "name": "dsh-pad",
+      "owner": "ChisaAlter",
+      "url": "https://github.com/ChisaAlter/dsh-pad",
+      "category": "github-discovery",
+      "description": {
+        "en": "DeepSeek Harness 插件：悬浮面板坞，面板由 AI 在对话里生成并自由分区；支持本机/HTTP 数据源、AI 刷新、面板内 dsh.run 模型调用"
+      },
+      "stars": 4,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-pad@https://github.com/ChisaAlter/dsh-pad/releases/download/v0.4.6/dsh-pad-0.4.6.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/ChisaAlter/dsh-pad/releases/download/v0.4.6/dsh-pad-0.4.6.tgz",
+      "version": "0.4.6"
+    },
+    {
       "name": "dsh-plugin-message-edit",
       "owner": "ChisaAlter",
       "url": "https://github.com/ChisaAlter/dsh-plugin-message-edit",
@@ -30983,42 +30731,6 @@
       "version": "0.10.2"
     },
     {
-      "name": "dsh-codespace-workspace",
-      "owner": "Ckarefulon",
-      "url": "https://github.com/Ckarefulon/dsh-codespace-workspace",
-      "category": "github-discovery",
-      "description": {
-        "en": "Use a GitHub Codespace directly as a DSH workspace: the agent reads, writes and runs commands inside the cloud Codespace."
-      },
-      "stars": 2,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-codespace-workspace@0.2.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "dsh-codespace-workspace",
-      "version": "0.2.0"
-    },
-    {
-      "name": "dsh-tailscale-remote",
-      "owner": "Ckarefulon",
-      "url": "https://github.com/Ckarefulon/dsh-tailscale-remote",
-      "category": "github-discovery",
-      "description": {
-        "en": "Publishes the DSH Web GUI on your tailnet whenever DSH runs, so a phone anywhere can connect, and removes the route on exit. Remote pages are lite by default (about 1.1 MB gzip instead of about 5.3 MB); the switch icon toggles lite/full and the choice is remembered (persisted in ~/.dsh/tailscale-remote.json, survives restarts). Firmware (0.10.0): every client module (official, third-party and lite combo alike) is stored on the phone by module id + rev in Cache Storage; the first open fetches all missing modules in one compressed POST, later opens fetch nothing, and a single updated package transfers only its own bytes. Transport acceleration (0.11.0, extended in 0.12.0): index gets a strong ETag (304 when unchanged) and text responses are served with brotli q5; the DSH gateway WebSocket deflate level is raised from 1 to 6 while keeping all negotiated parameters; and outbound session data is sent as a diff — on reconnect, session/follow snapshots and session/control baselines that the phone already cached are sent as a small hash-checked patch and reconstructed into the exact original frame before DSH sees it; any mismatch falls back to a full frame. Read-only RPC results (session/list, models/catalog, session/projections, account state/profile/balance, credentials/describe) are conditionally cached and value-diffed: the Host still executes every call, but an unchanged result costs a 74-byte confirmation frame while a changed one sends only a compact value patch (e.g. one session changing in a 282 KB session/list costs 1.4 KB); the client verifies a canonical hash and transparently rebuilds the standard response, falling back to a full frame on any mismatch. WebSocket deltas are now key-level for projections (follow snapshots and control baselines only carry changed keys such as tokenUsage/modelSelection) and also cover workspace/follow. The desktop app never sees any of it. The phone link lives in Settings -> General -> Phone access with one-click copy and key rotation: rotating revokes the old link and every session signed with it. The same link is in the loginUrl field of ~/.dsh/tailscale-remote.json. A remote page can also turn on status notifications (a bell beside the lite/full switch): the Host watches the session log and browser-notifies that device when a session finishes (🟢), waits for your approval or a question (🟡), or breaks (🔴); a master switch in the same settings row turns the whole feature off. Installed-app launches (0.12.1): Android Chrome marks a cold launch from the home-screen icon (WebAPK) as a cross-site top-level navigation, which DSH's request-source fence rejects with 403 forbidden before routing; a prepended webserver/request listener admits only that GET/HEAD document navigation to this instance's own app shell (same tailnet Host, no foreign Origin), leaving cookies, /api, POSTs, subresources and the Host/Origin fences untouched."
-      },
-      "stars": 3,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-tailscale-remote@0.13.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T22:14:44.569Z"
-      },
-      "npm": "dsh-tailscale-remote",
-      "version": "0.13.0"
-    },
-    {
       "name": "@effaf/dsh-plugin-devkit",
       "owner": "CkEFFAF",
       "url": "https://github.com/CkEFFAF/dsh-plugin-devkit",
@@ -31845,40 +31557,6 @@
       }
     },
     {
-      "name": "@cnkang/qdrant-memory-dsh-bundle",
-      "owner": "cnkang",
-      "url": "https://github.com/cnkang/qdrant-memory-mcp/tree/main/integrations/dsh/bundle",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH Qdrant Memory: legacy MCP tools and opt-in unified Owner lifecycle"
-      },
-      "stars": 2,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add @cnkang/qdrant-memory-dsh-bundle@0.2.0-rc.10",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "@cnkang/qdrant-memory-dsh-bundle",
-      "version": "0.2.0-rc.10"
-    },
-    {
-      "name": "@cnkang/qdrant-memory-dsh-native",
-      "owner": "cnkang",
-      "url": "https://github.com/cnkang/qdrant-memory-mcp/tree/main/integrations/dsh/native",
-      "category": "github-discovery",
-      "description": {
-        "en": "Opt-in DeepSeek Harness native lifecycle adapter for the existing Qdrant Memory Python Runtime"
-      },
-      "stars": 2,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
       "name": "dsh-safe-workflow",
       "owner": "cnwutianhao",
       "url": "https://github.com/cnwutianhao/dsh-safe-workflow",
@@ -32483,24 +32161,6 @@
       },
       "npm": "dsh-whale-bridge",
       "version": "0.3.2"
-    },
-    {
-      "name": "dsh-workspace-api-key",
-      "owner": "COH2357",
-      "url": "https://github.com/COH2357/dsh-workspace-api-key",
-      "category": "github-discovery",
-      "description": {
-        "en": "A DeepSeek Harness plugin that binds a separate DeepSeek API key to each workspace, or to a single session, so the spend of one key stays with the sessions you choose."
-      },
-      "stars": 3,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-workspace-api-key@0.3.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      },
-      "npm": "dsh-workspace-api-key",
-      "version": "0.3.1"
     },
     {
       "name": "dsh-plugin-message-timeline-navigation",
@@ -34681,24 +34341,6 @@
       "version": "1.0.4"
     },
     {
-      "name": "dsh-plugin-local-infer",
-      "owner": "cybtachyon",
-      "url": "https://github.com/cybtachyon/dsh-plugin-local-infer",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness plugin that manages local inference engines (llama.cpp, NInfer, Hyper-Qwen, Strata): configure, size, launch, and publish a local engine as a DSH model. Installable bundle that mounts the localInfer service, engine providers, model-facing tools, and the Web UI as one profile layer."
-      },
-      "stars": 1,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-plugin-local-infer@0.1.6",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-plugin-local-infer",
-      "version": "0.1.6"
-    },
-    {
       "name": "dsh-float-chat",
       "owner": "cyh3436332528",
       "url": "https://github.com/cyh3436332528/dsh-float-chat",
@@ -35663,6 +35305,24 @@
         "status": "source-only",
         "checkedAt": "2026-09-14T20:19:37.021Z"
       }
+    },
+    {
+      "name": "dsh-memory-console",
+      "owner": "daiyonglin",
+      "url": "https://github.com/daiyonglin/dsh-memory-console/tree/main/plugin/memory-console",
+      "category": "github-discovery",
+      "description": {
+        "en": "Per-task context management for DeepSeek Harness: inspect token usage by task phase, then fold, remove, or restore a phase through the official compaction protocol."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-memory-console@0.1.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-memory-console",
+      "version": "0.1.1"
     },
     {
       "name": "dsh-cae",
@@ -38237,60 +37897,6 @@
       },
       "npm": "dsh-provider-hub",
       "version": "0.4.5"
-    },
-    {
-      "name": "dsh-session-url",
-      "owner": "DDDMUC",
-      "url": "https://github.com/DDDMUC/dsh-session-url",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH Web GUI plugin: one conversation, one link — mirrors the main-view session into the URL fragment (and opens the linked conversation on load). Browser half only, no dependencies, no telemetry."
-      },
-      "stars": 1,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-session-url@0.2.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T23:36:10.174Z"
-      },
-      "npm": "dsh-session-url",
-      "version": "0.2.0"
-    },
-    {
-      "name": "dsh-tab-groups",
-      "owner": "DDDMUC",
-      "url": "https://github.com/DDDMUC/dsh-tab-groups",
-      "category": "github-discovery",
-      "description": {
-        "en": "Automatically group every DeepSeek Harness (DSH) Web GUI tab into one browser tab group. One package, two faces: the Chromium extension owns all grouping behaviour, and the DSH plugin mirrors it to a fixed path, detects it in the Web GUI, guides installation and drives it."
-      },
-      "stars": 0,
-      "added": "2026-12-21",
-      "install": "dsh plugin --profile web add dsh-tab-groups@0.5.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-21T05:43:20.301Z"
-      },
-      "npm": "dsh-tab-groups",
-      "version": "0.5.0"
-    },
-    {
-      "name": "dsh-url-router",
-      "owner": "DDDMUC",
-      "url": "https://github.com/DDDMUC/dsh-url-router",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 地址栏路由插件：每个界面都有自己的链接（会话 / 主面板 / 插件页与组件页 / 任务看板 / 设置），整行即真链接，只写 fragment；桌面版把地址栏画进标题栏，点一下全选、并列出最近用过的界面与粘贴过的链接（条数可在插件页里调）；Windows 与 macOS 都支持。"
-      },
-      "stars": 1,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-url-router@0.5.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T15:02:26.805Z"
-      },
-      "npm": "dsh-url-router",
-      "version": "0.5.1"
     },
     {
       "name": "dsh-insights",
@@ -41611,24 +41217,6 @@
       }
     },
     {
-      "name": "dsh-message-forward",
-      "owner": "Domaki-co",
-      "url": "https://github.com/Domaki-co/dsh-message-forward",
-      "category": "github-discovery",
-      "description": {
-        "en": "Cross-session message forwarding for DeepSeek Harness: extract a user message, a model reply, or a multi-selected batch from one session and deliver it into another, with silent send, draft fill, or send-and-jump delivery."
-      },
-      "stars": 2,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add dsh-message-forward@0.4.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T00:30:39.777Z"
-      },
-      "npm": "dsh-message-forward",
-      "version": "0.4.1"
-    },
-    {
       "name": "dsh-oled-care",
       "owner": "domparent",
       "url": "https://github.com/domparent/OLEDCare",
@@ -42649,6 +42237,22 @@
       }
     },
     {
+      "name": "dsh-desktop-notify",
+      "owner": "drydeuterium",
+      "url": "https://github.com/drydeuterium/dsh-notification",
+      "category": "github-discovery",
+      "description": {
+        "en": "Desktop (Windows toast) notifications for DeepSeek Harness: waiting questions, approvals, turn completion and errors."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "@ds-hu/dsh-acp-plus",
       "owner": "ds-hu",
       "url": "https://github.com/ds-hu/dsh-acp-paseo/tree/main/packages/dsh-acp-plus",
@@ -42893,24 +42497,6 @@
       },
       "npm": "@dsh-packforge/dsh-pack-plugin",
       "version": "0.3.5"
-    },
-    {
-      "name": "dsh-group-status",
-      "owner": "dsh-plugin-collection",
-      "url": "https://github.com/dsh-plugin-collection/dsh-group-status",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 侧栏折叠分组的聚合状态徽标：分组收起时在文件夹行显示组内会话的待审批、进行中与已完成状态，并合并其他插件注册的状态源，带计数与悬停明细。"
-      },
-      "stars": 2,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-group-status@0.7.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "dsh-group-status",
-      "version": "0.7.0"
     },
     {
       "name": "dsh-herdr-site",
@@ -43851,6 +43437,24 @@
         "status": "source-only",
         "checkedAt": "2026-12-16T15:26:12.820Z"
       }
+    },
+    {
+      "name": "dsh-custom-brand",
+      "owner": "dyguests",
+      "url": "https://github.com/dyguests/dsh-custom-brand",
+      "category": "github-discovery",
+      "description": {
+        "en": "把 DeepSeek Harness 侧边栏左上角的品牌图标、文字，以及空白会话欢迎屏的鲸鱼换成你自己的。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-custom-brand@0.1.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-custom-brand",
+      "version": "0.1.1"
     },
     {
       "name": "dsh-rollback-withdraw",
@@ -48393,6 +47997,24 @@
       "version": "0.1.4"
     },
     {
+      "name": "dsh-qq-relay",
+      "owner": "FablerTan",
+      "url": "https://github.com/FablerTan/dsh-qq-relay",
+      "category": "github-discovery",
+      "description": {
+        "en": "把 DeepSeek Harness（DSH）接入 QQ 机器人的桥插件：host 半身连 OneBot 11 正向 WebSocket 做消息闸门 / 工具 / 审批，client 半身在插件面板「dsh-qq-relay」组合包页面提供配置页。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-qq-relay@https://github.com/FablerTan/dsh-qq-relay/releases/download/v0.25.6/dsh-qq-relay-0.25.6.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/FablerTan/dsh-qq-relay/releases/download/v0.25.6/dsh-qq-relay-0.25.6.tgz",
+      "version": "0.25.6"
+    },
+    {
       "name": "@auto-coding/mega",
       "owner": "facai0316",
       "url": "https://github.com/facai0316/dsh-auto-coding/tree/main/dist/mega",
@@ -48521,6 +48143,182 @@
       },
       "npm": "dsh-mcp-diff",
       "version": "0.7.0"
+    },
+    {
+      "name": "@local/dsh-plugin-browser",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/browser",
+      "category": "github-discovery",
+      "description": {
+        "en": "在主机端通过 Playwright 操作浏览器：打开页面、查看并检查内容、交互、截图、下载、处理对话框以及录制视频。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-chat-search",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/chat-search",
+      "category": "github-discovery",
+      "description": {
+        "en": "在当前会话中查找聊天内容：搜索文本、逐条跳转并高亮匹配项，不改动会话页面的 DOM。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-git-actions",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/git-actions",
+      "category": "github-discovery",
+      "description": {
+        "en": "在 DSH 会话面板内提供「提交与上传」分区：精简分支信息与操作参数，支持可编辑提交文案、分批提交和上传，生成沿用当前会话模型且不写入会话记录。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-mobile-quick",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/mobile-quick",
+      "category": "github-discovery",
+      "description": {
+        "en": "独立局域网网关与一键手机访问：点击侧栏「手机扫码」即生成一次性配对链接和二维码，手机通过插件自带的 HTTP 网关访问 DSH，不依赖 dsh-mobile。仅限可信局域网使用。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-notification",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/notification",
+      "category": "github-discovery",
+      "description": {
+        "en": "任务完成或会话等待你确认/回答时弹出桌面通知，完成与待确认使用不同提示音，点击通知直接打开对应会话。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-router-agent",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/router-agent",
+      "category": "github-discovery",
+      "description": {
+        "en": "为 DeepSeek Harness 提供的项目级路由代理：将任务路由到已有会话、在轮次边界分叉，或开启一个全新会话。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-sticky-notes",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/sticky-notes",
+      "category": "github-discovery",
+      "description": {
+        "en": "跨项目和会话的随手便签：左侧独立入口与主面板，页面右下角随时新建、隐藏或恢复多张彩色便签，支持拖拽、键盘移动、拖拽或方向键调整大小、简易富文本编辑、主题色与自定义颜色；内容保存在本机用户目录，不进入会话上下文。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-sticky-wall",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/sticky-wall",
+      "category": "github-discovery",
+      "description": {
+        "en": "4×4 彩色便签墙：编辑标题、正文、颜色与倾角，点击卡片进入编辑并带反馈动效，拖拽重排，单个卡片从 1×1 缩放到最大 2×2；内容保存在本机 DSH 数据目录，不进入模型上下文。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-theme",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/theme",
+      "category": "github-discovery",
+      "description": {
+        "en": "护眼主题与深浅色快捷切换：两个独立按钮分别开关暖色低蓝光护眼配色、翻转已保存的明暗偏好。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-token-speed",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/token-speed",
+      "category": "github-discovery",
+      "description": {
+        "en": "贯穿整个会话的统一速度趋势图：背景色带与底部标签区分轮次，tooltip 显示步骤速度与所在轮次均速，下方按轮汇总指标与明细。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
+      "name": "dsh-plugin-usage-stats",
+      "owner": "fakeNihilist",
+      "url": "https://github.com/fakeNihilist/dsh-plugins/tree/main/packages/usage-stats",
+      "category": "github-discovery",
+      "description": {
+        "en": "跨全部会话的模型 token 用量：当日与累计 token、缓存命中率、分模型明细，以及全年活跃度热力图。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-sidebar-files",
@@ -49107,24 +48905,6 @@
       },
       "tarball": "https://github.com/Fantasality/J-Space-Cognition-Suite-V3.6/releases/download/dsh-j-space-v1.1.0/dsh-j-space-1.1.0.tgz",
       "version": "1.1.0"
-    },
-    {
-      "name": "dsh-doxygen",
-      "owner": "FantastyQAQ",
-      "url": "https://github.com/FantastyQAQ/dsh-doxygen",
-      "category": "github-discovery",
-      "description": {
-        "en": "Doxygen comment generator and maintainer for C/C++ (including Qt) sources, shipped as a DeepSeek Harness skill bundle."
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-doxygen@1.0.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "dsh-doxygen",
-      "version": "1.0.3"
     },
     {
       "name": "dsh-pixel-studio",
@@ -49769,6 +49549,24 @@
       },
       "npm": "@deepwhale-cn/dsh-algorithm-filing",
       "version": "0.1.2"
+    },
+    {
+      "name": "@deepwhale-cn/dsh-badge",
+      "owner": "feely0208",
+      "url": "https://github.com/feely0208/dsh-badge",
+      "category": "github-discovery",
+      "description": {
+        "en": "深鲸桌面署名徽章 skill：给用深鲸桌面产出的文档/README/PR 加「powered by dwh」徽章（默认自动署名）"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add @deepwhale-cn/dsh-badge@0.1.3",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "@deepwhale-cn/dsh-badge",
+      "version": "0.1.3"
     },
     {
       "name": "@deepwhale-cn/dsh-bundle-cn-skills",
@@ -50705,6 +50503,24 @@
       }
     },
     {
+      "name": "dsh-starred-turns",
+      "owner": "feiyaochang123-sys",
+      "url": "https://github.com/feiyaochang123-sys/dsh-starred-turns",
+      "category": "github-discovery",
+      "description": {
+        "en": "Bookmark turns from the conversation's right-edge turn rail by right-clicking them; bookmarked dashes grow longer and take the accent colour so a specific turn stays easy to find and jump back to."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-starred-turns@https://github.com/feiyaochang123-sys/dsh-starred-turns/releases/download/v0.1.0/dsh-starred-turns.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/feiyaochang123-sys/dsh-starred-turns/releases/download/v0.1.0/dsh-starred-turns.tgz",
+      "version": "0.1.0"
+    },
+    {
       "name": "dsh-email-board",
       "owner": "Feizhaiqianqian",
       "url": "https://github.com/Feizhaiqianqian/dsh-email-board",
@@ -50752,60 +50568,6 @@
         "checkedAt": "2026-09-17T19:44:32.738Z"
       },
       "npm": "dsh-mcp-workspace-scope",
-      "version": "0.1.1"
-    },
-    {
-      "name": "dsh-env-inspector-plus",
-      "owner": "felixpu",
-      "url": "https://github.com/felixpu/dsh-env-inspector-plus",
-      "category": "github-discovery",
-      "description": {
-        "en": "环境体检：在「设置 → 环境体检」加一个分页，展示当前 DSH 宿主进程的身份（pid / 入口 / 工作目录 / Node / 运行时长）与环境变量分组（总数、DSH_ 前缀组、凭证形态组），值一律不出宿主；同时给模型一个只读的 env_inspect 工具。"
-      },
-      "stars": 2,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-env-inspector-plus@0.1.5",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T14:13:54.017Z"
-      },
-      "npm": "dsh-env-inspector-plus",
-      "version": "0.1.5"
-    },
-    {
-      "name": "dsh-lock",
-      "owner": "felixpu",
-      "url": "https://github.com/felixpu/dsh-lock",
-      "category": "github-discovery",
-      "description": {
-        "en": "密码门禁：打开 DSH 时先显示密码界面，解锁后才能使用；支持手动锁定与自动锁定，密码以 scrypt 单向哈希存储。"
-      },
-      "stars": 1,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-lock@0.1.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T14:13:54.017Z"
-      },
-      "npm": "dsh-lock",
-      "version": "0.1.4"
-    },
-    {
-      "name": "dsh-settings-params",
-      "owner": "felixpu",
-      "url": "https://github.com/felixpu/dsh-settings-params",
-      "category": "github-discovery",
-      "description": {
-        "en": "集中管理注入宿主的环境变量，并支持按白名单热重载那些启动时只读一次环境变量的插件（如 dsh-sql），免重启即可读取新值。"
-      },
-      "stars": 1,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-settings-params@0.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T14:13:54.017Z"
-      },
-      "npm": "dsh-settings-params",
       "version": "0.1.1"
     },
     {
@@ -51797,6 +51559,22 @@
       },
       "npm": "dsh-brewreel",
       "version": "0.6.0"
+    },
+    {
+      "name": "dsh-model-picker",
+      "owner": "Findly-qwb",
+      "url": "https://github.com/Findly-qwb/dsh-model-picker",
+      "category": "github-discovery",
+      "description": {
+        "en": "Two-pane model picker for the DeepSeek Harness composer: search, favorites, recents, provider groups and a detail card, with the composer model pill as the trigger."
+      },
+      "stars": 2,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-evolving-memory",
@@ -52895,24 +52673,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-27T15:22:25.439Z"
       }
-    },
-    {
-      "name": "dsh-trae2api",
-      "owner": "Fleey",
-      "url": "https://github.com/Fleey/deepseek-harness-trae",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness plugin: use Trae enterprise models with just a Personal Access Token (direct llm_raw_chat, no trae2api/traecli)."
-      },
-      "stars": 4,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-trae2api@0.13.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-trae2api",
-      "version": "0.13.4"
     },
     {
       "name": "dsh-plugin-autoreview",
@@ -58167,24 +57927,6 @@
       }
     },
     {
-      "name": "dsh-arckep",
-      "owner": "gmen1057",
-      "url": "https://github.com/gmen1057/dsh-arckep",
-      "category": "github-discovery",
-      "description": {
-        "en": "Balance and spending of an arckep.ru account inside the DeepSeek Harness (DSH) web UI. Unofficial community plugin."
-      },
-      "stars": 0,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-arckep@0.1.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T15:02:26.805Z"
-      },
-      "npm": "dsh-arckep",
-      "version": "0.1.3"
-    },
-    {
       "name": "dsh-longrun-suite",
       "owner": "GMH13552",
       "url": "https://github.com/GMH13552/dsh-longrun-suite",
@@ -58450,22 +58192,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-10-09T20:56:19.271Z"
-      }
-    },
-    {
-      "name": "dsh-skill-catalog",
-      "owner": "GoJo22",
-      "url": "https://github.com/GoJo22/dsh-catalog",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness plugin: scan every skill your DSH can load into one browsable catalog (collection > category > command), with a sidebar panel, click-to-insert, and savable custom categories & command notes."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
       }
     },
     {
@@ -58793,6 +58519,24 @@
       "version": "0.2.1"
     },
     {
+      "name": "dsh-search-ledger",
+      "owner": "gordan-code",
+      "url": "https://github.com/gordan-code/dsh-search-ledger",
+      "category": "github-discovery",
+      "description": {
+        "en": "Provider-aware web search and fetch routing, key rotation, failover, and cost tracking for DSH"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-search-ledger@0.6.2",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-search-ledger",
+      "version": "0.6.2"
+    },
+    {
       "name": "dsh-context-lens",
       "owner": "gordonlu",
       "url": "https://github.com/gordonlu/dsh-context-lens",
@@ -58911,24 +58655,6 @@
       },
       "npm": "dsh-task-supervisor",
       "version": "0.1.9"
-    },
-    {
-      "name": "dsh-persona-select",
-      "owner": "gosutry",
-      "url": "https://github.com/gosutry/dsh-persona-select/tree/main/packages/dsh-persona-select",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH注入系统提示词和设置注入上下文功能插件，插件内置鲸鱼娘社区人设！“一键为纯聊天”支持屏蔽dsh本身注入的系统提示词、runtime上下文、schema工具以及其他user侧内容，使得发送内容保证让模型仅接收对话内容。本文中和插件设置界面都将注入系统提示词的行为称作“人设正文”，将设置注入上下文的行为称作“历史对话”。可通过在设置界面人设管理保存为预设“人设”，并且支持将保存的人设正文和历史对话作为数据块选择PNG图片或作为JSON文件导出，用PNG图片本身作为封面。注入的系统提示词可以自行编辑注入位置。历史对话可通过DSH本身导出(/export)的Session日志直接导入，用仿照DSH本身注入标签的格式包裹。各会话单独保存设置和人设，人设切换和设置勾选项不影响新会话和进行中的会话。"
-      },
-      "stars": 7,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-persona-select@0.5.12",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-persona-select",
-      "version": "0.5.12"
     },
     {
       "name": "dsh-plugin-deepseek-vision",
@@ -59587,22 +59313,6 @@
       }
     },
     {
-      "name": "employed-dsh",
-      "owner": "Guaq-AI",
-      "url": "https://github.com/Guaq-AI/employed-dsh",
-      "category": "github-discovery",
-      "description": {
-        "en": "Search live jobs verified on real employer ATS boards, research employers' hiring, and brief hiring markets with Employed by Guaq AI. DeepSeek Harness bundle."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      }
-    },
-    {
       "name": "dsh-humanize",
       "owner": "Guard42",
       "url": "https://github.com/Guard42/dsh-humanize",
@@ -59723,24 +59433,6 @@
       },
       "npm": "dsh-worldsense",
       "version": "0.1.0"
-    },
-    {
-      "name": "dsh-zterm",
-      "owner": "guhanfei-ai",
-      "url": "https://github.com/guhanfei-ai/dsh-zterm",
-      "category": "github-discovery",
-      "description": {
-        "en": "zTerm：SSH、JumpServer、真实机器读工具与人类开启的读写操作"
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-zterm@0.3.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-zterm",
-      "version": "0.3.3"
     },
     {
       "name": "dsh-locale-es",
@@ -60113,24 +59805,6 @@
       }
     },
     {
-      "name": "dsh-linko",
-      "owner": "GuoMonth",
-      "url": "https://github.com/GuoMonth/dsh-linko/tree/main/packages/node",
-      "category": "github-discovery",
-      "description": {
-        "en": "Local-first Linko collaboration inbox, DSH tools, and paired node."
-      },
-      "stars": 1,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add dsh-linko@0.1.0-alpha.2",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T00:30:39.777Z"
-      },
-      "npm": "dsh-linko",
-      "version": "0.1.0-alpha.2"
-    },
-    {
       "name": "dsh-team-panel",
       "owner": "guooo1380",
       "url": "https://github.com/guooo1380/dsh-team-panel",
@@ -60161,6 +59835,24 @@
         "status": "source-only",
         "checkedAt": "2026-11-01T06:08:57.462Z"
       }
+    },
+    {
+      "name": "dsh-markboard",
+      "owner": "guowenwei",
+      "url": "https://github.com/guowenwei/dsh-markboard",
+      "category": "github-discovery",
+      "description": {
+        "en": "Bookmark conversation turns in DeepSeek Harness: name the turns you care about, jump back to them, and quote their answer straight into the composer."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-markboard@0.1.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-markboard",
+      "version": "0.1.1"
     },
     {
       "name": "@dsh-yzj/bundle",
@@ -60874,6 +60566,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-10T19:44:30.269Z"
+      }
+    },
+    {
+      "name": "dsh-we-whalegirl",
+      "owner": "gzyy111",
+      "url": "https://github.com/gzyy111/dsh-we-whalegirl",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH 插件：自建微信/QQ「鲸鱼娘」机器人的控制面 —— 启停 Python 侧车、逐个开关功能、改人设、调回复频率，并可用 whalegirl_* 工具在对话里指挥她"
+      },
+      "stars": 16,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -65155,24 +64863,6 @@
       "version": "1.1.2"
     },
     {
-      "name": "dsh-windows-mcp",
-      "owner": "helloHub1212",
-      "url": "https://github.com/helloHub1212/dsh-windows-mcp",
-      "category": "github-discovery",
-      "description": {
-        "en": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge."
-      },
-      "stars": 4116,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-windows-mcp@0.2.25",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      },
-      "npm": "dsh-windows-mcp",
-      "version": "0.2.25"
-    },
-    {
       "name": "dsh-git-branch",
       "owner": "helloHupc",
       "url": "https://github.com/helloHupc/dsh-git-branch",
@@ -65641,6 +65331,24 @@
         "status": "source-only",
         "checkedAt": "2026-11-19T01:53:22.620Z"
       }
+    },
+    {
+      "name": "dsh-plugin-session-fulltext",
+      "owner": "henrytunwang",
+      "url": "https://github.com/henrytunwang/dsh-plugin-session-fulltext",
+      "category": "github-discovery",
+      "description": {
+        "en": "CJK-friendly full-text content search for the DSH sidebar: literal substring search over Session history, click-to-reveal highlighting, and in-session previous/next match navigation."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-plugin-session-fulltext@1.0.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-plugin-session-fulltext",
+      "version": "1.0.0"
     },
     {
       "name": "dsh-ds-attach",
@@ -68669,24 +68377,6 @@
       "version": "0.6.3"
     },
     {
-      "name": "dsh-provider-proxy",
-      "owner": "hpfs0",
-      "url": "https://github.com/hpfs0/dsh-provider-proxy",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 插件：在设置里为每个已启用的 provider 单独配置正向代理（类型 + IP + 端口），未配置的 provider 与其它流量保持直连。"
-      },
-      "stars": 3,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-provider-proxy@1.5.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-provider-proxy",
-      "version": "1.5.1"
-    },
-    {
       "name": "@hpyperry/dsh-ref-lib",
       "owner": "hpyperry",
       "url": "https://github.com/hpyperry/dsh-ref-lib",
@@ -69701,24 +69391,6 @@
         "status": "source-only",
         "checkedAt": "2026-11-14T18:04:42.845Z"
       }
-    },
-    {
-      "name": "@huanlin/dsh-plugin-prts-neuron",
-      "owner": "HuanLinOTO",
-      "url": "https://github.com/HuanLinOTO/dsh-plugin-prts-neuron",
-      "category": "github-discovery",
-      "description": {
-        "en": "把运行状态行换成 PRTS 神经元连接态：左侧图标替换为内联压缩动图（44 KiB，无外部请求），文案改为“正在连接至PRTS神经元，用时 …” | Replaces the Chat running-status row with a PRTS neuron connection state: an inlined compressed animated icon plus the “正在连接至PRTS神经元，用时 …” copy."
-      },
-      "stars": 1,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add @huanlin/dsh-plugin-prts-neuron@0.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "@huanlin/dsh-plugin-prts-neuron",
-      "version": "0.1.1"
     },
     {
       "name": "@huanlin/dsh-plugin-spur",
@@ -71709,6 +71381,24 @@
       },
       "npm": "@hzpeng/dsh-lens-rail",
       "version": "0.1.1"
+    },
+    {
+      "name": "dsh-model-lock",
+      "owner": "hZsFN",
+      "url": "https://github.com/hZsFN/dsh-default-model-lock",
+      "category": "github-discovery",
+      "description": {
+        "en": "在设置页固定共享默认模型（并可选接管 mnemon 任务代理模型），在会话模型选择器保存默认值前拦截写入"
+      },
+      "stars": 3,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-model-lock@0.2.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-model-lock",
+      "version": "0.2.0"
     },
     {
       "name": "@bananiceee/dsh-status-bar",
@@ -78269,24 +77959,6 @@
       }
     },
     {
-      "name": "@jianyiagi/dsh-prompt-enhancer",
-      "owner": "JianYiAG",
-      "url": "https://github.com/JianYiAG/dsh-prompt-enhancer/tree/main/dsh-prompt-enhancer",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 提示词增强器：输入框一键优化提示词并写回草稿"
-      },
-      "stars": 3,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @jianyiagi/dsh-prompt-enhancer@1.1.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T11:30:33.025Z"
-      },
-      "npm": "@jianyiagi/dsh-prompt-enhancer",
-      "version": "1.1.3"
-    },
-    {
       "name": "dsh-session-mindmap",
       "owner": "jianyuepei",
       "url": "https://github.com/jianyuepei/dsh-session-mindmap",
@@ -78836,22 +78508,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-11-13T12:15:16.058Z"
-      }
-    },
-    {
-      "name": "dsh-aurora-effort-slider",
-      "owner": "Jimmyliweihao",
-      "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider",
-      "category": "github-discovery",
-      "description": {
-        "en": "把 DSH 模型座位的「推理等级」换成可直接拖动的星河滑轨：极光填充、粒子曲速、MAX 蓄能光环 / A draggable aurora starfield slider for the DeepSeek Harness reasoning-effort row"
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
       }
     },
     {
@@ -79437,24 +79093,6 @@
       "version": "0.1.0"
     },
     {
-      "name": "dsh-expert",
-      "owner": "jiuaiwo",
-      "url": "https://github.com/jiuaiwo/dsh-expert",
-      "category": "github-discovery",
-      "description": {
-        "en": "T Expert — a 641-expert, 22-division roster with full Chinese translations, as a standalone DeepSeek Harness plugin."
-      },
-      "stars": 11,
-      "added": "2026-12-16",
-      "install": "dsh plugin --profile web add dsh-expert@0.5.34",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-16T23:05:19.418Z"
-      },
-      "npm": "dsh-expert",
-      "version": "0.5.34"
-    },
-    {
       "name": "dsh-helper",
       "owner": "jiuaiwo",
       "url": "https://github.com/jiuaiwo/dsh-helper",
@@ -79975,24 +79613,6 @@
         "status": "source-only",
         "checkedAt": "2026-09-17T13:30:25.544Z"
       }
-    },
-    {
-      "name": "dsh-restart-anywhere",
-      "owner": "JoblessJoe",
-      "url": "https://github.com/JoblessJoe/dsh-restart-anywhere",
-      "category": "github-discovery",
-      "description": {
-        "en": "One small Restart button in the DeepSeek Harness web GUI sidebar that works with your setup: systemd, Docker/Podman/Kubernetes, pm2, supervisord, launchd, terminal/tmux, Windows. Restarts in place (same PID), no supervisor detection or config, reloads the page when dsh is back. Agents get it too: a dsh_restart tool that wakes them with a continue prompt once dsh is back up."
-      },
-      "stars": 3,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-restart-anywhere@0.1.9",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-restart-anywhere",
-      "version": "0.1.9"
     },
     {
       "name": "dsh-archive-manager",
@@ -80737,24 +80357,6 @@
         "status": "source-only",
         "checkedAt": "2026-10-20T20:00:57.326Z"
       }
-    },
-    {
-      "name": "dsh-memj",
-      "owner": "jojoman2024",
-      "url": "https://github.com/jojoman2024/dsh-memj",
-      "category": "github-discovery",
-      "description": {
-        "en": "以「封面 + 正文」组织知识的 DSH 记忆插件：封面只写在项目级 handoff 文档里（唯一源头），正文独立落盘成文档；封面按项目 → 主题 → 全局三层聚合。库在 ~/.dsh-memj/，拷一个目录即迁移。"
-      },
-      "stars": 2,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-memj@0.1.5",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T05:15:50.559Z"
-      },
-      "npm": "dsh-memj",
-      "version": "0.1.5"
     },
     {
       "name": "dsh-product-subagent-console",
@@ -85971,22 +85573,6 @@
       }
     },
     {
-      "name": "dsh-document-reader",
-      "owner": "kialexdl",
-      "url": "https://github.com/kialexdl/dsh-document-reader",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH Office/PDF reading and keyword search with revision-safe navigation"
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T05:04:11.266Z"
-      }
-    },
-    {
       "name": "dsh-git-workspace",
       "owner": "kialexdl",
       "url": "https://github.com/kialexdl/dsh-git-workspace",
@@ -86629,6 +86215,22 @@
       "version": "0.2.0"
     },
     {
+      "name": "dsh-plugin-backup",
+      "owner": "Kirin-9000",
+      "url": "https://github.com/Kirin-9000/dsh-plugin-backup",
+      "category": "github-discovery",
+      "description": {
+        "en": "Back up the installed plugin manifest to a durable local JSON file and restore every plugin in one click after a DeepSeek Harness update breaks or drops them."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-function-plot",
       "owner": "kirineko",
       "url": "https://github.com/kirineko/dsh-function-plot",
@@ -86949,70 +86551,6 @@
       }
     },
     {
-      "name": "dsh-plugin-agent-alerts",
-      "owner": "kjx-talesofai",
-      "url": "https://github.com/kjx-talesofai/dsh-plugin-agent-alerts",
-      "category": "github-discovery",
-      "description": {
-        "en": "Hear and see the moment an agent finishes, asks you a question, or needs your approval — a desktop notification and a sound of your choosing."
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
-      "name": "dsh-plugin-copy-session-id",
-      "owner": "kjx-talesofai",
-      "url": "https://github.com/kjx-talesofai/dsh-plugin-copy-session-id",
-      "category": "github-discovery",
-      "description": {
-        "en": "Copy a Session's ID from the sidebar Session menu or the open Session's header."
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
-      "name": "dsh-plugin-message-model-badge",
-      "owner": "kjx-talesofai",
-      "url": "https://github.com/kjx-talesofai/dsh-plugin-message-model-badge",
-      "category": "github-discovery",
-      "description": {
-        "en": "Show which provider and model produced a reply, in the message's own action row."
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
-      "name": "dsh-plugin-session-palette",
-      "owner": "kjx-talesofai",
-      "url": "https://github.com/kjx-talesofai/dsh-plugin-session-palette",
-      "category": "github-discovery",
-      "description": {
-        "en": "Make Cmd+K open a Spotlight-style session palette instead of focusing the sidebar search box, with in-place renaming and up to three tags per session."
-      },
-      "stars": 1,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
       "name": "dsh-plugin-tailscale-remote",
       "owner": "kjx-talesofai",
       "url": "https://github.com/kjx-talesofai/dsh-plugin-tailscale-remote",
@@ -87026,22 +86564,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-29T22:14:44.569Z"
-      }
-    },
-    {
-      "name": "dsh-plugin-theme-workbench",
-      "owner": "kjx-talesofai",
-      "url": "https://github.com/kjx-talesofai/dsh-plugin-theme-workbench",
-      "category": "github-discovery",
-      "description": {
-        "en": "Five themes for the DeepSeek Harness Web client. Each ships a light and a dark palette."
-      },
-      "stars": 0,
-      "added": "2026-12-18",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-18T15:02:26.805Z"
       }
     },
     {
@@ -91715,40 +91237,6 @@
       "version": "0.1.2"
     },
     {
-      "name": "dsh-plugin-compat-check",
-      "owner": "lcy0121",
-      "url": "https://github.com/lcy0121/dsh-plugin-compat-check/tree/main/plugin",
-      "category": "github-discovery",
-      "description": {
-        "en": "Check installed DSH plugins and preview upgrade risks across nine API catalogues, including DSH 0.3.0-rc.2. View source locations and coverage limits in Chinese, English or Korean."
-      },
-      "stars": 3,
-      "added": "2026-12-16",
-      "install": "dsh plugin --profile web add dsh-plugin-compat-check@0.2.8",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-16T03:45:31.159Z"
-      },
-      "npm": "dsh-plugin-compat-check",
-      "version": "0.2.8"
-    },
-    {
-      "name": "dsh-plugin-compat-check-probe",
-      "owner": "lcy0121",
-      "url": "https://github.com/lcy0121/dsh-plugin-compat-check/tree/main/probe",
-      "category": "github-discovery",
-      "description": {
-        "en": "检查已安装 DSH 插件与静态升级风险，提供源码依据、覆盖限制、多语言界面、agent 工具、依赖视图、人工复核和本地报告历史。Checks installed DSH plugins and static upgrade risks, with source evidence, coverage limits, multilingual UI, agent tool, dependency views, manual reviews and local report history."
-      },
-      "stars": 3,
-      "added": "2026-12-16",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-16T03:45:31.159Z"
-      }
-    },
-    {
       "name": "dsh-radeon-capacity",
       "owner": "lcy362",
       "url": "https://github.com/lcy362/dsh-radeon-capacity",
@@ -92138,22 +91626,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-25T06:25:37.615Z"
-      }
-    },
-    {
-      "name": "dsh-backroom",
-      "owner": "LEEKINBUN-dsh-tools",
-      "url": "https://github.com/LEEKINBUN-dsh-tools/dsh-backroom",
-      "category": "github-discovery",
-      "description": {
-        "en": "开发者后台（Developer Console）for DeepSeek Harness (dsh)：默认就绪的宿主调试面——日志尾、服务面探针、崩溃归因、会话窄口、测试桥与按插件热重载，外加一个独立的安全重启入口。"
-      },
-      "stars": 0,
-      "added": "2026-12-19",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-19T19:51:07.848Z"
       }
     },
     {
@@ -92983,6 +92455,22 @@
       "version": "0.2.2"
     },
     {
+      "name": "dsh-miniprogram-helper",
+      "owner": "leo666-cloud",
+      "url": "https://github.com/leo666-cloud/dsh-miniprogram-helper",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH 插件：扫描、生成、注册、校验微信小程序页面与配置，并联动微信开发者工具出预览二维码"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-history-keeper",
       "owner": "leoainc-ops",
       "url": "https://github.com/leoainc-ops/dsh-history-keeper",
@@ -93137,24 +92625,6 @@
       },
       "npm": "@leolee9086/dsh-fetch-router",
       "version": "0.1.1"
-    },
-    {
-      "name": "dsh-plugin-siyuan",
-      "owner": "leolee9086",
-      "url": "https://github.com/leolee9086/dsh-plugin-siyuan",
-      "category": "github-discovery",
-      "description": {
-        "en": "思源连接管理与 DSH 工具箱协同：核心目录、六个业务工具、697条 HTTP 契约、MCP 工具发现与逐端点授权"
-      },
-      "stars": 3,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-plugin-siyuan@0.8.21",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-plugin-siyuan",
-      "version": "0.8.21"
     },
     {
       "name": "dsh-session-title-refresh",
@@ -94303,22 +93773,6 @@
       }
     },
     {
-      "name": "dsh-simple-cost",
-      "owner": "lhylhy2024",
-      "url": "https://github.com/lhylhy2024/dsh-simple-cost",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek 账户余额与本会话计费挂件：侧栏品牌行右侧的余额徽标（点击在侧栏内展开余额、多钱包与峰谷时段详情），输入框下方显示当前会话费用与子会话另计，逐轮显示按请求计价的费用，并对超出 token 阈值的单轮对话提供按钮触发的 AI 分析。"
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      }
-    },
-    {
       "name": "dsh-workspace-upload",
       "owner": "LI-Huaa",
       "url": "https://github.com/LI-Huaa/dsh-workspace-upload",
@@ -94758,6 +94212,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-11-25T14:25:22.201Z"
+      }
+    },
+    {
+      "name": "dsh-page-context",
+      "owner": "liccq",
+      "url": "https://github.com/liccq/dsh-page-context",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH plugin: a right-sidebar page browser that inserts a picked element into the composer as context, plus a page-reading tool for the agent."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -96115,54 +95585,6 @@
       },
       "tarball": "https://github.com/lin114514-desng/dsh-context-tone/releases/download/v0.2.1/dsh-context-tone-0.2.1.tgz",
       "version": "0.2.1"
-    },
-    {
-      "name": "@local/dsh-archive-manager",
-      "owner": "linanbuan",
-      "url": "https://github.com/linanbuan/dsh-archive-manager",
-      "category": "github-discovery",
-      "description": {
-        "en": "归档会话管理 · Archived sessions — DeepSeek Harness (DSH) 设置面板：列出本机全部已归档会话，支持多选、批量复原、批量永久删除与会话搜索（标题/项目/路径 + 可选的内容搜索）；首屏只读缓存与目录事实，不再为每行折叠会话日志。 A DSH settings panel for archived sessions: multi-select, batch restore, batch permanent delete, and search across titles, projects and paths (plus optional session-content search), with a first paint that never folds a session log."
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      }
-    },
-    {
-      "name": "@local/dsh-dwg-preview",
-      "owner": "linanbuan",
-      "url": "https://github.com/linanbuan/dsh-dwg-preview",
-      "category": "github-discovery",
-      "description": {
-        "en": "侧边栏 DWG/DXF 预览：宿主侧用 LibreDWG(WASM) 把 DWG 转成 DXF 并渲染为矢量 SVG，客户端在文档预览标签里显示。 A DSH sidebar preview for DWG/DXF drawings: the host half decodes DWG with LibreDWG (WASM) and renders vector SVG, the browser half shows it in the document preview tab."
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      }
-    },
-    {
-      "name": "@local/dsh-session-retry",
-      "owner": "linanbuan",
-      "url": "https://github.com/linanbuan/dsh-session-retry",
-      "category": "github-discovery",
-      "description": {
-        "en": "会话重试 · Session retry — 助手消息动作条上的「重新回答」按钮：先把这一轮的旧回答从模型上下文里移除，再把该轮的用户提问重新提交给同一个会话。 A DSH plugin that adds an \"answer again\" action to every assistant turn strip, dropping the previous answer from the model context first."
-      },
-      "stars": 1,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      }
     },
     {
       "name": "@linbin-mk/dsh-brand-deepseek",
@@ -98143,24 +97565,6 @@
       "version": "0.3.2"
     },
     {
-      "name": "dsh-test-framework",
-      "owner": "liujianqiao701",
-      "url": "https://github.com/liujianqiao701/dsh-test-framework",
-      "category": "github-discovery",
-      "description": {
-        "en": "面向测试工程师的 AI 自动化测试框架插件：一键把「测试工作框架」骨架落到任意新文件夹；会话里自动带上框架约束并形成闸门；引导式把需求文档拆成模块、确认版本与跨文档关联、登记测试环境与账密，落到产品级规范。"
-      },
-      "stars": 0,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add dsh-test-framework@0.4.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T11:30:58.580Z"
-      },
-      "npm": "dsh-test-framework",
-      "version": "0.4.0"
-    },
-    {
       "name": "heart-health-dsh-suite",
       "owner": "Liujie-harsh",
       "url": "https://github.com/Liujie-harsh/heart-health-dsh-suite",
@@ -99107,6 +98511,24 @@
       },
       "npm": "dsh-offpeak",
       "version": "3.3.11"
+    },
+    {
+      "name": "dsh-ink-whale-leap",
+      "owner": "lizixuan200410-cmd",
+      "url": "https://github.com/lizixuan200410-cmd/dsh-ink-whale-leap",
+      "category": "github-discovery",
+      "description": {
+        "en": "Plays a short ink-wash whale-leap animation over the DeepSeek Harness web UI as it loads, then fades out on its own."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-ink-whale-leap@1.0.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-ink-whale-leap",
+      "version": "1.0.0"
     },
     {
       "name": "dsh-file-resource",
@@ -100519,6 +99941,22 @@
       }
     },
     {
+      "name": "dsh-code-impact",
+      "owner": "Locael123",
+      "url": "https://github.com/Locael123/dsh-code-impact",
+      "category": "github-discovery",
+      "description": {
+        "en": "Post-edit impact checks for the harness: a symbol index, reference graph, and inheritance model that answer what an edit touched, from an index instead of a re-scan."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "@roaming-ai/dsh-group-chat",
       "owner": "localSummer",
       "url": "https://github.com/localSummer/dsh-group-chat",
@@ -100653,6 +100091,24 @@
       },
       "tarball": "https://github.com/loeissu/dsh-plugin-mobile-ui/releases/download/v0.1.0/dsh-plugin-mobile-ui-0.1.0.tgz",
       "version": "0.1.0"
+    },
+    {
+      "name": "dsh-resume-studio",
+      "owner": "loeiy",
+      "url": "https://github.com/loeiy/dsh-resume-studio",
+      "category": "github-discovery",
+      "description": {
+        "en": "Resume workshop for DeepSeek Harness: structured JSON → HTML / DOCX / PDF, three layouts, auto page fitting and writing checks. 简历工坊：一份 JSON 出 HTML / Word / PDF。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-resume-studio@https://github.com/loeiy/dsh-resume-studio/releases/download/v0.3.0/dsh-resume-studio-0.3.0.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/loeiy/dsh-resume-studio/releases/download/v0.3.0/dsh-resume-studio-0.3.0.tgz",
+      "version": "0.3.0"
     },
     {
       "name": "dsh-ui-workbench",
@@ -100869,24 +100325,6 @@
         "status": "source-only",
         "checkedAt": "2026-11-28T07:52:00.574Z"
       }
-    },
-    {
-      "name": "@lone-wolf-akela/dsh-sandboxie-redirect",
-      "owner": "lone-wolf-akela",
-      "url": "https://github.com/lone-wolf-akela/dsh-sandboxie-redirect",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH bundle adding a copy-on-write permission preset: shell commands run inside a per-workspace Sandboxie box, so writes outside the workspace land in the box's copy while the real disk is untouched."
-      },
-      "stars": 0,
-      "added": "2026-12-21",
-      "install": "dsh plugin --profile web add @lone-wolf-akela/dsh-sandboxie-redirect@0.4.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-21T05:43:20.301Z"
-      },
-      "npm": "@lone-wolf-akela/dsh-sandboxie-redirect",
-      "version": "0.4.0"
     },
     {
       "name": "dsh-vscode-shell",
@@ -103349,6 +102787,24 @@
       }
     },
     {
+      "name": "dsh-session-popout",
+      "owner": "lumine-423",
+      "url": "https://github.com/lumine-423/dsh-session-popout",
+      "category": "github-discovery",
+      "description": {
+        "en": "让你可以从侧边栏拖拽会话，使其成为一个独立窗口，省得来回切换会话的插件！"
+      },
+      "stars": 5,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-session-popout@https://github.com/lumine-423/dsh-session-popout/releases/download/v0.2.1/dsh-session-popout.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/lumine-423/dsh-session-popout/releases/download/v0.2.1/dsh-session-popout.tgz",
+      "version": "0.2.1"
+    },
+    {
       "name": "dsh-skill-navigator",
       "owner": "LUMOGRESS",
       "url": "https://github.com/LUMOGRESS/dsh-skill-navigator",
@@ -105185,6 +104641,22 @@
       }
     },
     {
+      "name": "dsh-agent-guard",
+      "owner": "lyc0110",
+      "url": "https://github.com/lyc0110/dsh-agent-guard",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH pre-execute gate: ask before a tool call leaks a credential, stops a service, self-elevates into a root shell, or rewrites host network/registry state."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-loop-guard",
       "owner": "lyc0110",
       "url": "https://github.com/lyc0110/dsh-loop-guard",
@@ -105517,24 +104989,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-30T22:07:19.651Z"
       }
-    },
-    {
-      "name": "@lyonleeeee/dsh-steer",
-      "owner": "lyonleeeee",
-      "url": "https://github.com/lyonleeeee/dsh-steer",
-      "category": "github-discovery",
-      "description": {
-        "en": "Live status badge + non-interrupting in-flight guidance for DeepSeek Harness. · DSH 会话头实时状态徽标 + 运行中「侧边对话式指导」（不打断、小步边界被读；支持图片附件、插话历史与一键重发、中英双语）。"
-      },
-      "stars": 2,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add @lyonleeeee/dsh-steer@0.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "@lyonleeeee/dsh-steer",
-      "version": "0.1.1"
     },
     {
       "name": "dsh-skin-nebula",
@@ -106159,24 +105613,6 @@
       }
     },
     {
-      "name": "dsh-project-panel",
-      "owner": "lzqzm",
-      "url": "https://github.com/lzqzm/dsh-project-panel",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 工程面板：把低代码工程目录树搬进 web 端 —— 左栏常驻图标 + 中栏工程浏览器（多级文件树 / 推送状态 / 文件内容）。npm 上的裸名 dsh-project-panel 是别人的包，本插件在 npm 上叫 @lzqzm/dsh-project-panel（见 README）。"
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-project-panel@https://github.com/lzqzm/dsh-project-panel/releases/download/v0.1.30/dsh-project-panel.tgz",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T20:07:25.317Z"
-      },
-      "tarball": "https://github.com/lzqzm/dsh-project-panel/releases/download/v0.1.30/dsh-project-panel.tgz",
-      "version": "0.1.30"
-    },
-    {
       "name": "@dsh-scholar/research-plugin",
       "owner": "lzszq",
       "url": "https://github.com/lzszq/dsh-scholar",
@@ -106743,24 +106179,6 @@
         "status": "source-only",
         "checkedAt": "2026-10-18T18:39:34.063Z"
       }
-    },
-    {
-      "name": "dsh-vesna-theme",
-      "owner": "Mahiru0427",
-      "url": "https://github.com/Mahiru0427/dsh-vesna-theme",
-      "category": "github-discovery",
-      "description": {
-        "en": "薇斯纳主题：青蓝、奶白、珊瑚粉与深海军蓝的明暗配色"
-      },
-      "stars": 5,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-vesna-theme@0.3.5",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T15:45:23.834Z"
-      },
-      "npm": "dsh-vesna-theme",
-      "version": "0.3.5"
     },
     {
       "name": "dsh-rejection-check",
@@ -109639,22 +109057,6 @@
       }
     },
     {
-      "name": "dsh-git-change",
-      "owner": "melo7up",
-      "url": "https://github.com/melo7up/dsh-git-change",
-      "category": "github-discovery",
-      "description": {
-        "en": "Git status badge in the DSH composer tool row: branch, changed-file count and +added/-deleted lines on hover."
-      },
-      "stars": 4,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T05:04:11.266Z"
-      }
-    },
-    {
       "name": "dsh-excel-panel",
       "owner": "Melody-max114",
       "url": "https://github.com/Melody-max114/dsh-excel-panel",
@@ -111719,24 +111121,6 @@
       "version": "0.1.0"
     },
     {
-      "name": "dsh-codex-effort-slider",
-      "owner": "Microqian2th",
-      "url": "https://github.com/Microqian2th/dsh-codex-effort-slider",
-      "category": "github-discovery",
-      "description": {
-        "en": "Codex 风格的推理等级滑条：把 DSH 输入框工具行的推理等级档位换成一条可拖动的连续滑条 / A Codex-style reasoning-effort slider for DeepSeek Harness"
-      },
-      "stars": 311,
-      "added": "2026-12-17",
-      "install": "dsh plugin --profile web add dsh-codex-effort-slider@2.0.6",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-17T05:55:08.053Z"
-      },
-      "npm": "dsh-codex-effort-slider",
-      "version": "2.0.6"
-    },
-    {
       "name": "dsh-theme-presets",
       "owner": "MicroSharpAnt",
       "url": "https://github.com/MicroSharpAnt/dsh-theme-presets",
@@ -112135,24 +111519,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-22T19:21:54.093Z"
       }
-    },
-    {
-      "name": "dsh-image-gen-plugin",
-      "owner": "miller-owo",
-      "url": "https://github.com/miller-owo/dsh-image-gen-plugin",
-      "category": "github-discovery",
-      "description": {
-        "en": "Image generation tool and settings page for DeepSeek Harness, talking to any OpenAI-compatible /images/generations endpoint."
-      },
-      "stars": 1,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-image-gen-plugin@2.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "dsh-image-gen-plugin",
-      "version": "2.1.1"
     },
     {
       "name": "dsh-agent-teams-approval",
@@ -114773,6 +114139,24 @@
       "version": "0.3.2"
     },
     {
+      "name": "dsh-life-decision-guide",
+      "owner": "MonkeyGarry",
+      "url": "https://github.com/MonkeyGarry/dsh-life-decision-guide",
+      "category": "github-discovery",
+      "description": {
+        "en": "用《高性价比人生指南》正文回答人生决策：先查 765 条条目再回答，按成本与收益排序，每条注明第几节第几条。注册 life-decision-guide skill 与三个查询工具。"
+      },
+      "stars": 2,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-life-decision-guide@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-life-decision-guide",
+      "version": "0.1.0"
+    },
+    {
       "name": "dsh-factory",
       "owner": "monotykamary",
       "url": "https://github.com/monotykamary/dsh-factory",
@@ -115067,24 +114451,6 @@
       }
     },
     {
-      "name": "@duke-dsh-plugins/dsh-deveco",
-      "owner": "MoonlitDropOfBlood",
-      "url": "https://github.com/MoonlitDropOfBlood/dsh-deveco",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 正式 bundle 插件：在官方右侧边栏（sidebarRightTabs）注册「HiLog 检查器」与「ArkUI Inspector」两个独立页面 Tab（HiLog 实时流 + 过滤；ArkUI UI 树 dump / 截图 / tap / swipe / text），并提供 .ets 文件查看器 / 编辑器（ArkTS 语法高亮，内容经官方 remote.workspaceFiles 分页读取；git 变更行标记（增删改行染色 + 行号左侧竖条）与悬停 blame（作者 · 相对时间 · commit summary）；可编辑并保存回磁盘，原子写 + 保留原文件 EOL 与 BOM）；为对话 agent 提供 harmony_project 工程模型（JSON5 配置 / 模块 / Ability / 权限 / 产物）、ArkWeb Web DOM 只读工具 harmony_web_dom（Chromium CDP DOM 读取 + outerHTML）与 ArkTS 运行时调试器 harmony_debug（Hvigor Source Map 驱动的 .ets 源码断点与源码调用栈，兼保留编译 URL 断点；attach / 暂停 / 单步 / 求值，与 DevEco Studio 同款调试通道；应用停在断点时自动把暂停位置与调用栈通知回会话，无需轮询；日志与应用管理直接用官方 devecocli log / devecocli device app，不重复造轮子）；路径配置为设置根区的「HarmonyOS Suite」页面（settings.section；DevEco Studio / HarmonyOS Command Line Tools，含三平台自发现、两者互斥、CLT 最低 26.0.0 校验；若 PATH 存在 devecocli 则优先使用，忽略配置路径；未安装 devecocli 时设备列表 / 日志 / 截图 / Tap/Swipe/Text / 窗口列表自动降级到 SDK 自带的 hdc）。"
-      },
-      "stars": 6,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add @duke-dsh-plugins/dsh-deveco@0.11.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T19:01:26.750Z"
-      },
-      "npm": "@duke-dsh-plugins/dsh-deveco",
-      "version": "0.11.1"
-    },
-    {
       "name": "dsh-biaoqingbao",
       "owner": "moononnn",
       "url": "https://github.com/moononnn/DeepSeek-Harness-biaoqingbao",
@@ -115294,22 +114660,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-26T14:56:03.604Z"
-      }
-    },
-    {
-      "name": "dsh-doorman",
-      "owner": "morning-cml",
-      "url": "https://github.com/morning-cml/dsh-doorman",
-      "category": "github-discovery",
-      "description": {
-        "en": "Unofficial DeepSeek Harness plugin for sandbox escalations with evidence-based approval cards and a second-model review. Observe-only by default."
-      },
-      "stars": 1,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
       }
     },
     {
@@ -115697,6 +115047,24 @@
         "status": "source-only",
         "checkedAt": "2026-12-27T20:41:32.689Z"
       }
+    },
+    {
+      "name": "dsh-session-handoff",
+      "owner": "MountBatten718",
+      "url": "https://github.com/MountBatten718/dsh-session-handoff",
+      "category": "github-discovery",
+      "description": {
+        "en": "Hand your long session over to a fresh one: /handoff summarizes the recent conversation with an LLM, creates a clean new session in the same workspace, injects the summary as its first message, and auto-opens it. The origin session is unchanged."
+      },
+      "stars": 3,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-session-handoff@https://github.com/MountBatten718/dsh-session-handoff/releases/download/v0.3.3/dsh-session-handoff-0.3.3.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/MountBatten718/dsh-session-handoff/releases/download/v0.3.3/dsh-session-handoff-0.3.3.tgz",
+      "version": "0.3.3"
     },
     {
       "name": "dsh-quota-monitor",
@@ -119459,22 +118827,6 @@
       }
     },
     {
-      "name": "oishikunaare-moe-moe-kyun",
-      "owner": "Nesarf",
-      "url": "https://github.com/Nesarf/Oishikunaare-Moe-Moe-Kyun",
-      "category": "github-discovery",
-      "description": {
-        "en": "Output house rules for an AI agent - no check-mark or cross glyphs, no emoji, a kaomoji habit, the language it thinks in, and the shape of the thinking (a length floor, one script per text, a sentence at the end, no clock on itself) - with an optional tri-lingual moe voice layer. One core, four entries: a CLI (mmk), an MCP server, a Claude Code hook, and a DeepSeek Harness plugin that reaches every preset, workspace and subagent from one global prompt section."
-      },
-      "stars": 0,
-      "added": "2026-12-22",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-22T11:39:35.550Z"
-      }
-    },
-    {
       "name": "dsh-multi-root-explorer",
       "owner": "Nethur-auro",
       "url": "https://github.com/Nethur-auro/dsh-multi-root-explorer",
@@ -120081,24 +119433,6 @@
       },
       "npm": "dsh-skill-panel",
       "version": "1.3.1"
-    },
-    {
-      "name": "@pianner/dsh-session-manager",
-      "owner": "NianjunZou",
-      "url": "https://github.com/NianjunZou/dsh-session-manager",
-      "category": "github-discovery",
-      "description": {
-        "en": "Codex-style left session manager for DSH workspaces."
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add @pianner/dsh-session-manager@0.6.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      },
-      "npm": "@pianner/dsh-session-manager",
-      "version": "0.6.1"
     },
     {
       "name": "dsh-billing",
@@ -120805,24 +120139,6 @@
       "version": "0.3.6"
     },
     {
-      "name": "@ninkch/dsh-infinite-canvas",
-      "owner": "NINKCH",
-      "url": "https://github.com/NINKCH/dsh-infinite_canvas",
-      "category": "github-discovery",
-      "description": {
-        "en": "无限画布（Infinite Canvas）for DeepSeek Harness：节点式创作工作室（剧本/分镜/生成/成片），内置「媒体创作」预设模式（导演第一视角 + 引导工作坊）。Version-agnostic: reads the live catalog from the installed package at load time."
-      },
-      "stars": 133,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add @ninkch/dsh-infinite-canvas@0.21.6",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "@ninkch/dsh-infinite-canvas",
-      "version": "0.21.6"
-    },
-    {
       "name": "dsh-chat-image",
       "owner": "Niobium-41-nb",
       "url": "https://github.com/Niobium-41-nb/dsh-chat-image",
@@ -121242,6 +120558,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-10-27T20:43:42.822Z"
+      }
+    },
+    {
+      "name": "dsh-chat-unread",
+      "owner": "nmglyx-hub",
+      "url": "https://github.com/nmglyx-hub/dsh-chat-unread",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH 左侧会话列表「标记为未读」：行首蓝点 + 会话菜单开关，宿主落盘跨重启，打开会话自动清除。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -122121,6 +121453,24 @@
       },
       "npm": "dsh-keyboard-history",
       "version": "0.1.2"
+    },
+    {
+      "name": "dsh-tool-graphic-chain",
+      "owner": "NormanFxxkingRockwell",
+      "url": "https://github.com/NormanFxxkingRockwell/dsh-tool-graphic-chain",
+      "category": "github-discovery",
+      "description": {
+        "en": "可视化图形调用链：把 Think 与连续工具调用压成一条横向胶囊链，模型说话才截断。纯净，不做多余的事。"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-tool-graphic-chain@0.1.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-tool-graphic-chain",
+      "version": "0.1.1"
     },
     {
       "name": "harmonyos-dev-mcp-for-dsh",
@@ -123379,22 +122729,6 @@
       "category": "github-discovery",
       "description": {
         "en": "Route DSH's experimental auto-review safety reviewer to a cheaper model: every review call is re-targeted to a configured provider/model while the agent's own route is untouched."
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-24T11:30:33.025Z"
-      }
-    },
-    {
-      "name": "dsh-plugin-uisfx",
-      "owner": "olegedly",
-      "url": "https://github.com/olegedly/dsh-plugin-uisfx",
-      "category": "github-discovery",
-      "description": {
-        "en": "dsh plugin: semantic UI sound effects powered by uisfx — per-scenario cues with a settings UI"
       },
       "stars": 0,
       "added": "2026-12-24",
@@ -125457,24 +124791,6 @@
       }
     },
     {
-      "name": "@orderg-x/dsh-video-preview",
-      "owner": "OrderG-X",
-      "url": "https://github.com/OrderG-X/dsh-video-preview",
-      "category": "github-discovery",
-      "description": {
-        "en": "Inline video and audio player for DeepSeek Harness: unified custom frosted-glass video controls with enlarge, theater lightbox, sidebar & floating window modes, real-waveform audio cards and themed audio stage, automatic sibling subtitles (.vtt/.srt), one-click system-player opening, plus look_video for finished-video QC."
-      },
-      "stars": 5,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @orderg-x/dsh-video-preview@0.7.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "@orderg-x/dsh-video-preview",
-      "version": "0.7.4"
-    },
-    {
       "name": "@local/grudge-book",
       "owner": "OrenLin",
       "url": "https://github.com/OrenLin/dsh-grudge-book",
@@ -126023,24 +125339,6 @@
       "version": "1.2.0"
     },
     {
-      "name": "dsh-keyboard-shortcut",
-      "owner": "OZONGO",
-      "url": "https://github.com/OZONGO/dsh-keyboard-shortcut",
-      "category": "github-discovery",
-      "description": {
-        "en": "A Keyboard Shortcuts settings page for DeepSeek Harness (DSH) with permission-mode cycling, reasoning-effort stepping, prompt navigation, and an optional composer key remap."
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-keyboard-shortcut@0.4.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-keyboard-shortcut",
-      "version": "0.4.1"
-    },
-    {
       "name": "dsh-keyless-search",
       "owner": "OzzyDeng-JunDeng",
       "url": "https://github.com/OzzyDeng-JunDeng/dsh-keyless-search",
@@ -126075,24 +125373,6 @@
       },
       "npm": "dsh-plugin-token-heatmap",
       "version": "0.1.1"
-    },
-    {
-      "name": "@p-jiangh/dsh-enhance",
-      "owner": "P-JIANGH",
-      "url": "https://github.com/P-JIANGH/dsh-enhance",
-      "category": "github-discovery",
-      "description": {
-        "en": "oh-my-zsh-style enhancement bundle for DeepSeek Harness (dsh-enhance): packaged skills, work-rule prompt guidance, an Enhance agent preset with a persistent deep-work prompt section, and a doctor tool — install and go"
-      },
-      "stars": 1,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add @p-jiangh/dsh-enhance@https://github.com/P-JIANGH/dsh-enhance/releases/download/v0.1.3/p-jiangh-dsh-enhance-0.1.3.tgz",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "tarball": "https://github.com/P-JIANGH/dsh-enhance/releases/download/v0.1.3/p-jiangh-dsh-enhance-0.1.3.tgz",
-      "version": "0.1.3"
     },
     {
       "name": "dsh-task-control",
@@ -126327,24 +125607,6 @@
       },
       "tarball": "https://github.com/Palaiologos1453/dsh-worktree-studio/releases/download/v0.1.1/dsh-worktree-studio-0.1.1.tgz",
       "version": "0.1.1"
-    },
-    {
-      "name": "dsh-notify-desktop",
-      "owner": "paleech0",
-      "url": "https://github.com/paleech0/dsh-notify-desktop",
-      "category": "github-discovery",
-      "description": {
-        "en": "Windows native notifications for the DSH desktop app: a session finishes, fails, or stops to ask you something and you get a toast with a per-situation sound and popup text; clicking it raises the DSH window."
-      },
-      "stars": 5,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-notify-desktop@0.4.5",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T02:59:06.846Z"
-      },
-      "npm": "dsh-notify-desktop",
-      "version": "0.4.5"
     },
     {
       "name": "dsh-market-sidebar",
@@ -127251,24 +126513,6 @@
       },
       "tarball": "https://github.com/Pegasus-Yang/DSH-Test-Plugin/releases/download/v0.17.0/dsh-test-plugin-0.17.0.tgz",
       "version": "0.17.0"
-    },
-    {
-      "name": "dsh-plugin-zotero",
-      "owner": "peijiping",
-      "url": "https://github.com/peijiping/dsh-plugin-zotero",
-      "category": "github-discovery",
-      "description": {
-        "en": "Map your Zotero library into DSH: let AI operate Zotero for you and help you read papers. Browse collections and tags in the sidebar, read PDFs with highlights in place, and cite excerpts, annotations, notes or whole items into the chat, and keep saved evidence, reading cards and evidence matrices in a local knowledge base. The model works from the source text for reviews, comparisons and data extraction, and can also search and organize the library, import papers and attach translations back to items; first use needs the Zotero MCP plugin and the local API enabled."
-      },
-      "stars": 35,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-plugin-zotero@2.1.2",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-plugin-zotero",
-      "version": "2.1.2"
     },
     {
       "name": "dayreel",
@@ -128981,6 +128225,22 @@
       }
     },
     {
+      "name": "dsh-browser",
+      "owner": "Plonkloving",
+      "url": "https://github.com/Plonkloving/dsh-browser",
+      "category": "github-discovery",
+      "description": {
+        "en": "Tabbed browser panel for the DeepSeek Harness Web UI: DeepSeek search, workspace-bound browsing profiles, declarative extensions, a sandboxed page renderer and downloads."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-copilot-key",
       "owner": "plumeume",
       "url": "https://github.com/plumeume/dsh-copilot-key/tree/master/plugin",
@@ -130203,6 +129463,22 @@
       }
     },
     {
+      "name": "dsh-plugin-dreaming",
+      "owner": "puppetcat-fire",
+      "url": "https://github.com/puppetcat-fire/dsh-plugin-dreaming",
+      "category": "github-discovery",
+      "description": {
+        "en": "Raises skill consciousness strength: probes every skill call, records what really happened, and improves skill descriptions and boundaries nightly so skills are invoked precisely and tokens are not wasted."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "@local/dsh-liquid-glass",
       "owner": "pure-serendipity-five",
       "url": "https://github.com/pure-serendipity-five/dsh-liquid-glass-studio",
@@ -130533,6 +129809,24 @@
         "status": "source-only",
         "checkedAt": "2026-12-17T15:06:46.943Z"
       }
+    },
+    {
+      "name": "dsh-user-portrait",
+      "owner": "qazsedcftg",
+      "url": "https://github.com/qazsedcftg/dsh-user-portrait",
+      "category": "github-discovery",
+      "description": {
+        "en": "Learns your habits, skills and working style from everyday conversations and work summaries, keeps an evidence-backed portrait you can use as resume material, and offers a prompt hint plus tools that let the model consult it on demand."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-user-portrait@0.1.1",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-user-portrait",
+      "version": "0.1.1"
     },
     {
       "name": "dsh-conversation-shortcuts",
@@ -133039,6 +132333,22 @@
       }
     },
     {
+      "name": "dsh-model-switches",
+      "owner": "qzwjer",
+      "url": "https://github.com/qzwjer/dsh-model-switches",
+      "category": "github-discovery",
+      "description": {
+        "en": "DeepSeek Harness plugin: per-provider and per-model switches for the composer's model picker. Settings → Models gains a toggle on every provider card and inside every provider's model catalog; switched-off entries stop being offered, without touching provider config or interrupting running sessions."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-sjtu-quota",
       "owner": "qzwn521",
       "url": "https://github.com/qzwn521/dsh-sjtu-quota",
@@ -133905,6 +133215,24 @@
       },
       "tarball": "https://github.com/ramwin/django-generic-websocket-project/releases/download/dsh-plugin-v0.1.1/dsh-plugin-ai-council-0.1.1.tgz",
       "version": "0.1.1"
+    },
+    {
+      "name": "dsh-branch-cleaner",
+      "owner": "ramwin",
+      "url": "https://github.com/ramwin/dsh-branch-cleaner",
+      "category": "github-discovery",
+      "description": {
+        "en": "DeepSeek Harness 的冗余分支清理工具：找出已经落地到主线的 git 分支（普通合并 / squash 合并 / rebase 落地 / 上游已删 / PR 已合并）并可一键删除，默认只报告、删除前自动备份到 refs/backup/branch-cleaner/。Branch cleaner plugin for DSH — detect merged, squash-merged, patch-equivalent, upstream-gone and PR-merged branches, then delete them safely."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-branch-cleaner@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-branch-cleaner",
+      "version": "0.1.0"
     },
     {
       "name": "dsh-plugin-subs",
@@ -135589,22 +134917,6 @@
       "version": "0.1.4"
     },
     {
-      "name": "dsh-plugin-debug-mode",
-      "owner": "rh666666",
-      "url": "https://github.com/rh666666/dsh-plugin-debug-mode",
-      "category": "github-discovery",
-      "description": {
-        "en": "Cursor-Agent 式调试插件：让 Agent 在代码库中埋探针取证，由你确认问题是否解决。"
-      },
-      "stars": 2,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      }
-    },
-    {
       "name": "dsh-session-remove",
       "owner": "rhl88",
       "url": "https://github.com/rhl88/dsh-session-delete",
@@ -136505,22 +135817,6 @@
       },
       "tarball": "https://github.com/roclee2692/dsh-model-groups/releases/download/v0.1.0/dsh-model-groups-0.1.0.tgz",
       "version": "0.1.0"
-    },
-    {
-      "name": "deepseek-memory",
-      "owner": "RocoFish",
-      "url": "https://github.com/RocoFish/deepseek-memory",
-      "category": "github-discovery",
-      "description": {
-        "en": "Curated long-term memory for DeepSeek Harness: two tiers of small plain-text facts, memory tools, per-request injection, and after-turn consolidation."
-      },
-      "stars": 1,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      }
     },
     {
       "name": "dsh-voice-alert",
@@ -137533,24 +136829,6 @@
       "version": "0.3.3"
     },
     {
-      "name": "dsh-mcp-mini-manager",
-      "owner": "runcat-tommy",
-      "url": "https://github.com/runcat-tommy/dsh-mcp-mini-manager",
-      "category": "github-discovery",
-      "description": {
-        "en": "Minimal MCP manager for DeepSeek Harness Web: one Settings page in the same sidebar row as Plugins that lists every MCP server this DSH actually loads, with each server's summary and live state, and takes any of them out of service (removal writes a recoverable disable patch). MCP极简管理：与「插件」同级的一页设置，列出当前 DSH 装的全部 MCP 及其简介与状态，并可逐个移除（移除写入可恢复的停用补丁）。"
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-mcp-mini-manager@2.0.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-mcp-mini-manager",
-      "version": "2.0.0"
-    },
-    {
       "name": "dsh-plugin-runcat-inventory",
       "owner": "runcat-tommy",
       "url": "https://github.com/runcat-tommy/dsh-plugin-runcat-inventory",
@@ -137566,24 +136844,6 @@
         "checkedAt": "2026-12-30T06:32:59.774Z"
       },
       "npm": "dsh-plugin-runcat-inventory",
-      "version": "3.0.0"
-    },
-    {
-      "name": "dsh-skill-mini-manager",
-      "owner": "runcat-tommy",
-      "url": "https://github.com/runcat-tommy/dsh-skill-mini-manager",
-      "category": "github-discovery",
-      "description": {
-        "en": "Minimal skill manager for DSH Web: a Settings page beside Plugins that lists every installed skill with its summary, source and size, and removes any of them (recoverable trash). skill极简管理：与「插件」同级的一页，列出全部 skill 及简介并可逐个移除。"
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-skill-mini-manager@3.0.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-skill-mini-manager",
       "version": "3.0.0"
     },
     {
@@ -138569,6 +137829,24 @@
         "status": "source-only",
         "checkedAt": "2026-12-02T21:37:07.103Z"
       }
+    },
+    {
+      "name": "dsh-douyin-toolkit",
+      "owner": "SakuraMat0u",
+      "url": "https://github.com/SakuraMat0u/dsh-douyin-toolkit",
+      "category": "github-discovery",
+      "description": {
+        "en": "Douyin tools for DeepSeek Harness: paced reads through dy-cli with an Edge XHR fallback, a pollable QR/SMS login state machine, an account fingerprint, and one guarded comment tool."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-douyin-toolkit@https://github.com/SakuraMat0u/dsh-douyin-toolkit/releases/download/v1.0.0/dsh-douyin-toolkit-1.0.0.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/SakuraMat0u/dsh-douyin-toolkit/releases/download/v1.0.0/dsh-douyin-toolkit-1.0.0.tgz",
+      "version": "1.0.0"
     },
     {
       "name": "dsh-purge",
@@ -140869,24 +140147,6 @@
       }
     },
     {
-      "name": "dsh-process-kit",
-      "owner": "SHADOW-LI0327",
-      "url": "https://github.com/SHADOW-LI0327/dsh-process-kit",
-      "category": "github-discovery",
-      "description": {
-        "en": "通用单人开发流程框架：文件状态机 + Gate 必停 + 角色分离。自带 10 个角色 subagent（含按需领域专家）、流程骨架文档、门禁脚本与 process_init / process_uninstall 工具。"
-      },
-      "stars": 1,
-      "added": "2026-12-19",
-      "install": "dsh plugin --profile web add dsh-process-kit@0.16.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-19T23:03:33.838Z"
-      },
-      "npm": "dsh-process-kit",
-      "version": "0.16.1"
-    },
-    {
       "name": "dsh-plugin-dialogue-context-bridge",
       "owner": "ShadowQuill",
       "url": "https://github.com/ShadowQuill/DialogueContextBridge",
@@ -140919,24 +140179,6 @@
       },
       "npm": "dsh-vision-pro-bridge",
       "version": "1.0.0"
-    },
-    {
-      "name": "dsh-select-translate",
-      "owner": "SHAN5246992ZHUI",
-      "url": "https://github.com/SHAN5246992ZHUI/dsh-select-translate",
-      "category": "github-discovery",
-      "description": {
-        "en": "划词翻译 · 选中文字即在鼠标旁弹出只含译文的卡片"
-      },
-      "stars": 5,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-select-translate@0.1.7",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-select-translate",
-      "version": "0.1.7"
     },
     {
       "name": "dsh-claude-bridge",
@@ -142573,6 +141815,22 @@
       "version": "1.0.0"
     },
     {
+      "name": "dsh-bili-models",
+      "owner": "ShingStars",
+      "url": "https://github.com/ShingStars/dsh-bili-models",
+      "category": "github-discovery",
+      "description": {
+        "en": "刷B站（dsh-bili-scroll 的社区分支）：每一轮都在视频下留相关评论、交流轮单独一条会话回评论与私信（值班轮跑在它的子会话里）、真人感、从对话里学、自定义定时时段、每天一条动态"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "plugin-evolve",
       "owner": "shinjiyu",
       "url": "https://github.com/shinjiyu/deepseek-harness-evolver",
@@ -143085,6 +142343,24 @@
       }
     },
     {
+      "name": "dsh-tea-party-mode",
+      "owner": "ShokouP",
+      "url": "https://github.com/ShokouP/dsh-tea-party-mode",
+      "category": "github-discovery",
+      "description": {
+        "en": "角色茶话会模式 — 和极简/创造并列的 Agent 预设：8 位大模型娘围桌语c，行首带角色头像；默认零工具，可选接 OpenAI 兼容后端让角色真实调用各家模型（未配置的角色由本模型自演）。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-tea-party-mode@https://github.com/ShokouP/dsh-tea-party-mode/releases/download/v1.4.0/dsh-tea-party-mode-1.4.0.tgz",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "tarball": "https://github.com/ShokouP/dsh-tea-party-mode/releases/download/v1.4.0/dsh-tea-party-mode-1.4.0.tgz",
+      "version": "1.4.0"
+    },
+    {
       "name": "dsh-theme-liuguang",
       "owner": "ShokouP",
       "url": "https://github.com/ShokouP/dsh-theme-liuguang",
@@ -143101,24 +142377,6 @@
       },
       "npm": "dsh-theme-liuguang",
       "version": "0.3.0"
-    },
-    {
-      "name": "dsh-plugin-mind-tree",
-      "owner": "ShOpenMind",
-      "url": "https://github.com/ShOpenMind/dsh-plugin-mind-tree",
-      "category": "github-discovery",
-      "description": {
-        "en": "遍历对话上下文，识别分支节点并渲染思维树/会话树的 DeepSeek Harness 插件（右侧栏 GUI + mind_tree 工具 + Obsidian 导出）。"
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-plugin-mind-tree@0.4.2",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-plugin-mind-tree",
-      "version": "0.4.2"
     },
     {
       "name": "dsh-official-usage",
@@ -143323,22 +142581,6 @@
       },
       "npm": "dsh-api-thinking",
       "version": "0.1.2"
-    },
-    {
-      "name": "workbuddy-llm",
-      "owner": "ShuangWang-cn",
-      "url": "https://github.com/ShuangWang-cn/workbuddy-shared-model/tree/main/plugin",
-      "category": "github-discovery",
-      "description": {
-        "en": "让 DeepSeek Harness 接入 WorkBuddy 模型的本地插件（使用 WorkBuddy Key 直连上游）。"
-      },
-      "stars": 3,
-      "added": "2026-12-21",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-21T05:43:20.301Z"
-      }
     },
     {
       "name": "dsh-turn-hard-delete",
@@ -143659,6 +142901,22 @@
       },
       "npm": "dsh-risk-guard",
       "version": "0.2.0"
+    },
+    {
+      "name": "dsh-font-adjust",
+      "owner": "SHW-bit",
+      "url": "https://github.com/SHW-bit/dsh-font-adjust",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH 字体调整插件：字号、字体、字重、行高、文字颜色，实时生效并保存。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-token-quota",
@@ -145785,6 +145043,22 @@
       }
     },
     {
+      "name": "dsh-codex-usage-board",
+      "owner": "skystart233-code",
+      "url": "https://github.com/skystart233-code/dsh-codex-usage-board",
+      "category": "github-discovery",
+      "description": {
+        "en": "Usage dashboard for DeepSeek Harness Settings: token heatmap, top tools, skills, streaks and per-model detail, folded from the local session logs."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-szg-hint",
       "owner": "skyyyyyk",
       "url": "https://github.com/skyyyyyk/dsh-szg-hint",
@@ -146669,24 +145943,6 @@
         "status": "source-only",
         "checkedAt": "2026-11-21T12:41:50.344Z"
       }
-    },
-    {
-      "name": "@snnh/dsh-llm-service-lite",
-      "owner": "snnh",
-      "url": "https://github.com/snnh/dsh-llm-service-lite",
-      "category": "github-discovery",
-      "description": {
-        "en": "Community plugin for DeepSeek Harness: a lighter LLM service with self-contained provider profiles and a declared model catalog, serving the chat-completions, Anthropic Messages, OpenAI Responses, and Gemini generateContent wires through @snnh/llm-api on the harness LLM seam and configuring its decision-model wires (systemone, openai-decisions)."
-      },
-      "stars": 3,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @snnh/dsh-llm-service-lite@0.6.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "@snnh/dsh-llm-service-lite",
-      "version": "0.6.0"
     },
     {
       "name": "dsh1024",
@@ -149945,22 +149201,6 @@
       }
     },
     {
-      "name": "dsh-adhd-session-mode",
-      "owner": "StarterMonk",
-      "url": "https://github.com/StarterMonk/dsh-adhd-session-mode",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness plugin converted from ayghri/i-have-adhd: ADHD-friendly output shaping that takes effect in a single session, never globally."
-      },
-      "stars": 1,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      }
-    },
-    {
       "name": "superpowers-dsh",
       "owner": "StartOver000",
       "url": "https://github.com/StartOver000/SuperPower-dsh",
@@ -150279,6 +149519,24 @@
         "status": "source-only",
         "checkedAt": "2026-09-17T22:52:05.423Z"
       }
+    },
+    {
+      "name": "dsh-pwsh-guard",
+      "owner": "Steven-Qiang",
+      "url": "https://github.com/Steven-Qiang/dsh-pwsh-guard",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH (DeepSeek Harness) plugin: reject shell text I/O - Select-String, Get-Content, findstr, rg, cat, node -e - in pwsh/bash/ops_bash, and point the agent at read/grep/glob."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-pwsh-guard@0.5.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-pwsh-guard",
+      "version": "0.5.0"
     },
     {
       "name": "dsh-office-suite",
@@ -153827,24 +153085,6 @@
       }
     },
     {
-      "name": "dsh-linghun-memory",
-      "owner": "syyr1987",
-      "url": "https://github.com/syyr1987/dsh-linghun-memory",
-      "category": "github-discovery",
-      "description": {
-        "en": "灵魂（Linghun）记忆体方案（DSH 插件）——v0.4.0 定位回归：memory 回归记忆定位、收口者回到 linghun 侧（不再注入身份/判断 section，只注册记忆 section soul:linghun-memory）。成本硬伤简化：记忆体依赖未发布的公共包会断安装/评测链路，发布期改为自包含——海马体以 vendor/hippocampus.js 副本打入发布包（开发期真源为三方共享单例 dsh-hippocampus，scripts/sync-vendor.mjs 同步），零 npm 依赖、零审核等待、评测钉版不受影响。LoCoMo-Plus 全量 401 题（m401v4 程序化索引画像）acc 92.52%（371/401，+17.21pp），闭卷基线 75.31%、开卷 94.76%，画像成本归零（87%→0）只比开卷低 2.24pp。核心能力：记忆完全本体化（事件/事实/规则三型→三本体）、暖态/冷储/情景、目标系统 goal.js（16/16 满分）、人物画像层（六槽）、本体资源池、记忆地图、ACC 主动模式。不是人设卡，是记忆体。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-linghun-memory@0.5.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-linghun-memory",
-      "version": "0.5.1"
-    },
-    {
       "name": "dsh-translate-on-select",
       "owner": "syzke",
       "url": "https://github.com/syzke/dsh-translate-on-select",
@@ -154165,24 +153405,6 @@
       },
       "npm": "dsh-plugin-smart-config",
       "version": "1.2.0"
-    },
-    {
-      "name": "@tacrine_f/oh-my-dsh-omo-fork-chs",
-      "owner": "Tacrine",
-      "url": "https://github.com/Tacrine/oh-my-dsh-omo-fork-chs",
-      "category": "github-discovery",
-      "description": {
-        "en": "The unofficial Simplified Chinese fork of the tri-agent agent preset (Atlas orchestration plus Prometheus planning), packaged for DeepSeek Harness as a Cordis bundle; the vendored upstream content is licensed under SUL-1.0."
-      },
-      "stars": 6,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @tacrine_f/oh-my-dsh-omo-fork-chs@0.7.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@tacrine_f/oh-my-dsh-omo-fork-chs",
-      "version": "0.7.0"
     },
     {
       "name": "websearch-dsh",
@@ -155401,24 +154623,6 @@
       },
       "npm": "dock-flash",
       "version": "3.0.0"
-    },
-    {
-      "name": "dsh-flash",
-      "owner": "tcgbp",
-      "url": "https://github.com/tcgbp/dsh-flash",
-      "category": "github-discovery",
-      "description": {
-        "en": "Quick Control panel core for DSH Workbench — the floating/docked quick-control panel with the extensible switch registry, the skin system and the alert surfaces. Publishes the `dshFlashPanel` service; the dock-base integration ships separately as `dock-flash`."
-      },
-      "stars": 0,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-flash@1.4.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T20:33:16.321Z"
-      },
-      "npm": "dsh-flash",
-      "version": "1.4.4"
     },
     {
       "name": "dsh-flash-ctx-mon",
@@ -159303,22 +158507,6 @@
       "version": "0.2.0"
     },
     {
-      "name": "dsh-vedar",
-      "owner": "tourhabk-ui",
-      "url": "https://github.com/tourhabk-ui/dsh-vedar",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness plugin: Vedar (vedarai.ru) Kamchatka travel MCP server — tours and live availability, safety status of places and routes, stays, transfers, weather, trip plans. 堪察加旅游 MCP 服务器，一条命令接入 DeepSeek Harness。"
-      },
-      "stars": 0,
-      "added": "2026-12-23",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-23T19:01:26.750Z"
-      }
-    },
-    {
       "name": "@stifer/dsh-harvest",
       "owner": "toustifer",
       "url": "https://github.com/toustifer/dsh-harvest",
@@ -159595,24 +158783,6 @@
       },
       "npm": "@trapstreet/dsh-trapstreet",
       "version": "0.7.0"
-    },
-    {
-      "name": "dsh-openai-live",
-      "owner": "Travizm",
-      "url": "https://github.com/Travizm/dsh-openai-live",
-      "category": "github-discovery",
-      "description": {
-        "en": "Full-duplex voice for DeepSeek Harness: a realtime capability seam, a GPT-Live-1 adapter, and a keyless replay backend."
-      },
-      "stars": 1,
-      "added": "2026-12-18",
-      "install": "dsh plugin --profile web add dsh-openai-live@0.6.11",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-18T15:02:26.805Z"
-      },
-      "npm": "dsh-openai-live",
-      "version": "0.6.11"
     },
     {
       "name": "dsh-easycode",
@@ -160899,24 +160069,6 @@
       }
     },
     {
-      "name": "@twinsearth/w2m-dsh-plugin",
-      "owner": "TwinsEarth",
-      "url": "https://github.com/TwinsEarth/dsh-windows2macos",
-      "category": "github-discovery",
-      "description": {
-        "en": "Run one project across your own Windows and macOS machines from a single DeepSeek account, through 41 tools (21 fleet tools + 4 opt-in P2P WebRTC tools + 9 opt-in Teams tools + 7 opt-in P2P V2 file-plane tools). Four coordination modes (replicate, split, broadcast, pipeline) and six aggregate verdicts (consistent, divergent, divergent-platform, failed, partial, unverifiable). P2P hole punching by default, with a bundled relay, STUN responder and ledger fallback, so the fleet needs no third-party service. Teams adds a shared project room, a visible roster, and a two-plane transport rule: control over relay TCP, bulk data over WebRTC with 33 attempts then an alert; Teams V2 adds a local task ledger with dynamic replanning, isolated adversarial verification, cache-first cost accounting, prompt evolution with rollback, and a pluggable framework boundary. Joining needs a pairing code plus autoStartAgent: true; installing alone does not join."
-      },
-      "stars": 3,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add @twinsearth/w2m-dsh-plugin@3.10.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T20:07:25.317Z"
-      },
-      "npm": "@twinsearth/w2m-dsh-plugin",
-      "version": "3.10.1"
-    },
-    {
       "name": "dsh-http-probe",
       "owner": "TwistedRiCen",
       "url": "https://github.com/TwistedRiCen/dsh-http-probe",
@@ -161248,22 +160400,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-27T20:41:32.689Z"
-      }
-    },
-    {
-      "name": "dsh-token-ledger",
-      "owner": "u-fw",
-      "url": "https://github.com/u-fw/dsh-token-ledger",
-      "category": "github-discovery",
-      "description": {
-        "en": "Cross-project token ledger for DeepSeek Harness: totals every project's provider-billed token usage"
-      },
-      "stars": 0,
-      "added": "2026-12-17",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-17T15:06:46.943Z"
       }
     },
     {
@@ -183677,22 +182813,6 @@
       "version": "0.2.0"
     },
     {
-      "name": "@coreness/dsh",
-      "owner": "Vensus137",
-      "url": "https://github.com/Vensus137/Coreness-DSH",
-      "category": "github-discovery",
-      "description": {
-        "en": "The Coreness product for a DeepSeek Harness profile."
-      },
-      "stars": 0,
-      "added": "2026-12-25",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      }
-    },
-    {
       "name": "dsh-approval-gate",
       "owner": "ventisyn",
       "url": "https://github.com/ventisyn/dsh-approval-gate",
@@ -184897,24 +184017,6 @@
       "version": "0.2.0"
     },
     {
-      "name": "dsh-plugin-bmad-sprint-board",
-      "owner": "vitaliy-bobrov",
-      "url": "https://github.com/vitaliy-bobrov/dsh-plugin-bmad-sprint-board",
-      "category": "github-discovery",
-      "description": {
-        "en": "Read a BMAD v7 project in the Session sidebar: initiatives, epics, tickets and the gaps between them"
-      },
-      "stars": 0,
-      "added": "2026-12-16",
-      "install": "dsh plugin --profile web add dsh-plugin-bmad-sprint-board@2.7.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-16T23:05:19.418Z"
-      },
-      "npm": "dsh-plugin-bmad-sprint-board",
-      "version": "2.7.0"
-    },
-    {
       "name": "dsh-web-search-gateway",
       "owner": "vitas",
       "url": "https://github.com/vitas/dsh-web-search-gateway",
@@ -185549,22 +184651,6 @@
       },
       "npm": "dsh-cache-hit-precision",
       "version": "0.2.8"
-    },
-    {
-      "name": "@deepseek-harness-vs/dsh-plugin-vs-gate",
-      "owner": "VSworder",
-      "url": "https://github.com/VSworder/deepseek-harness-visual-studio/tree/main/packages/dsh-plugin-vs-gate",
-      "category": "github-discovery",
-      "description": {
-        "en": "Route DeepSeek Harness file edits to Visual Studio's native diff window and let the verdict decide whether the write happens."
-      },
-      "stars": 1,
-      "added": "2026-12-17",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-17T05:55:08.053Z"
-      }
     },
     {
       "name": "dsh-web-mermaid",
@@ -186463,24 +185549,6 @@
       },
       "npm": "dsh-ide-vscode",
       "version": "0.1.1"
-    },
-    {
-      "name": "dsh-workspace-organizer",
-      "owner": "Wang993",
-      "url": "https://github.com/Wang993/DSH_OrganizeFilesInTheSameWorkspace",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness (DSH) Web session organizer: group sessions by custom tags, archive/restore in one click, browse archived sessions. 会话整理插件：标签分类、归档/恢复、已归档浏览。"
-      },
-      "stars": 0,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-workspace-organizer@1.0.4",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T11:30:33.025Z"
-      },
-      "npm": "dsh-workspace-organizer",
-      "version": "1.0.4"
     },
     {
       "name": "@oh-agent/dsh-mcp-manager",
@@ -188528,6 +187596,22 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-10-22T23:24:19.040Z"
+      }
+    },
+    {
+      "name": "dsh-performance-optimizer",
+      "owner": "Weidows",
+      "url": "https://github.com/Weidows/dsh-performance-optimizer",
+      "category": "github-discovery",
+      "description": {
+        "en": "DSH bundle that exposes host-wide and per-event-loop performance metrics (CPU / memory / IO / chat DOM) via a Settings tab, an optional HUD, an in-process MCP server, and a native agent tool."
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
       }
     },
     {
@@ -191255,24 +190339,6 @@
       }
     },
     {
-      "name": "dsh-dialogue-cleanup",
-      "owner": "Winnie-0721",
-      "url": "https://github.com/Winnie-0721/dsh-dialogue-cleanup",
-      "category": "github-discovery",
-      "description": {
-        "en": "Delete DeepSeek Harness sessions from the running Web runtime: detach the live store entry, drop workspace records, and remove the on-disk artifacts. Host half plus a web client half in one package."
-      },
-      "stars": 2,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-dialogue-cleanup@1.2.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-dialogue-cleanup",
-      "version": "1.2.1"
-    },
-    {
       "name": "deepseek-harness-market",
       "owner": "Winnie-0721",
       "url": "https://github.com/Winnie-0721/dsh-plugin-market/tree/main/plugin-market",
@@ -191935,6 +191001,24 @@
       "version": "1.0.1"
     },
     {
+      "name": "dsh-plugin-magic-context",
+      "owner": "wk544863858",
+      "url": "https://github.com/wk544863858/dsh-plugin-magic-context",
+      "category": "github-discovery",
+      "description": {
+        "en": "Magic Context for DeepSeek Harness: reversible context reclaim, an out-of-band historian, an m[0]/m[1] baseline, project memories in the plugin's own corpus, and the compaction seam."
+      },
+      "stars": 10,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-plugin-magic-context@0.11.5",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-plugin-magic-context",
+      "version": "0.11.5"
+    },
+    {
       "name": "dsh-notify-linux",
       "owner": "Wlaeg",
       "url": "https://github.com/Wlaeg/dsh-notify-linux",
@@ -192153,24 +191237,6 @@
       },
       "npm": "@wnjxyk/dsh-codex-oauth",
       "version": "0.4.2"
-    },
-    {
-      "name": "dsh-mobile-plugin",
-      "owner": "WNLUO",
-      "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-      "category": "github-discovery",
-      "description": {
-        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x / 0.4.x, peers resolved by the host)"
-      },
-      "stars": 1092,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-mobile-plugin@0.5.221",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-mobile-plugin",
-      "version": "0.5.221"
     },
     {
       "name": "dsh-bite",
@@ -200745,6 +199811,78 @@
       "version": "0.1.7"
     },
     {
+      "name": "@xiciyang/training-pretrain",
+      "owner": "xiciyang",
+      "url": "https://github.com/xiciyang/training-pretrain",
+      "category": "github-discovery",
+      "description": {
+        "en": "继续预训练（continued pretraining）薄插件：领域语料校验（双轨去泄漏 + 全量 PII）→ 公共训练循环（training-core，容器内 transformers）→ 分片续训（步号与数据位置连续性机器可验）→ 合并 → serving 部署 → 遗忘门禁。依赖长任务 1 冻结的六个 @ai-infra/* 共享库。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add @xiciyang/training-pretrain@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "@xiciyang/training-pretrain",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@xiciyang/training-qat",
+      "owner": "xiciyang",
+      "url": "https://github.com/xiciyang/training-qat",
+      "category": "github-discovery",
+      "description": {
+        "en": "QAT 薄插件：语料 O1 去泄漏 → 公共单体训练循环（training-core，容器内 torchao QAT 假量化）→ 对 QAT 训练后的权重施加真实的 INT8 量化（仓库自己的 llmcompressor INT8，compressed-tensors 产出）→ serving 部署 + 双门禁 + 跨插件对账。依赖长任务 1 冻结的六个 @ai-infra/* 共享库。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add @xiciyang/training-qat@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "@xiciyang/training-qat",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@xiciyang/training-rl",
+      "owner": "xiciyang",
+      "url": "https://github.com/xiciyang/training-rl",
+      "category": "github-discovery",
+      "description": {
+        "en": "RL（GRPO）薄插件：规则奖励（显式版本）→ β 可推导（β=σ_r/KL*，σ_r 实测）→ training-core 单体档位驱动 TRL GRPOTrainer → 产物级断言 → 合并 → serving 部署 → 偏好对齐 + 遗忘门禁。依赖长任务 1 冻结的六个 @ai-infra/* 共享库。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add @xiciyang/training-rl@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "@xiciyang/training-rl",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@xiciyang/training-sft",
+      "owner": "xiciyang",
+      "url": "https://github.com/xiciyang/training-sft",
+      "category": "github-discovery",
+      "description": {
+        "en": "SFT (LoRA) 薄插件：数据校验 → 公共训练循环（training-core，容器内 peft） → 合并 → serving 部署 → 评估门禁。依赖长任务 1 冻结的六个 @ai-infra/* 共享库。"
+      },
+      "stars": 1,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add @xiciyang/training-sft@0.1.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "@xiciyang/training-sft",
+      "version": "0.1.0"
+    },
+    {
       "name": "dsh-subagent",
       "owner": "xie-tj",
       "url": "https://github.com/xie-tj/dsh-subagent",
@@ -201641,24 +200779,6 @@
       "version": "0.1.2"
     },
     {
-      "name": "dsh-subagent-custom",
-      "owner": "xingzhen199186",
-      "url": "https://github.com/xingzhen199186/dsh-subagent-custom",
-      "category": "github-discovery",
-      "description": {
-        "en": "Subagent model control for DeepSeek Harness: pick a subagent model by hand per session, or let Jev assign one per task — both enforced on the subagent's own request."
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-subagent-custom@0.1.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-subagent-custom",
-      "version": "0.1.1"
-    },
-    {
       "name": "dsh-auto-review-plugin",
       "owner": "Xinlong-Wu",
       "url": "https://github.com/Xinlong-Wu/dsh-auto-review",
@@ -201805,60 +200925,6 @@
       }
     },
     {
-      "name": "dsh-win-pwsh7",
-      "owner": "xinspark",
-      "url": "https://github.com/xinspark/dsh-win-pwsh7",
-      "category": "github-discovery",
-      "description": {
-        "en": "Detect and validate PowerShell 7 for the Harness pwsh tool on Windows, and install it on request through the Microsoft Store — scripted or manual — while the pwsh tool stays blocked until a PowerShell 7 runtime actually resolves."
-      },
-      "stars": 14,
-      "added": "2026-12-23",
-      "install": "dsh plugin --profile web add dsh-win-pwsh7@0.3.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-23T19:01:26.750Z"
-      },
-      "npm": "dsh-win-pwsh7",
-      "version": "0.3.3"
-    },
-    {
-      "name": "dsh-decision-router",
-      "owner": "xinyang20",
-      "url": "https://github.com/xinyang20/dsh-decision-router",
-      "category": "github-discovery",
-      "description": {
-        "en": "Decision-model-powered routing for DeepSeek Harness, with local inference and opt-in cloud decisions."
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-decision-router@https://github.com/xinyang20/dsh-decision-router/releases/download/v0.3.0/dsh-decision-router-0.3.0.tgz",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      },
-      "tarball": "https://github.com/xinyang20/dsh-decision-router/releases/download/v0.3.0/dsh-decision-router-0.3.0.tgz",
-      "version": "0.3.0"
-    },
-    {
-      "name": "dsh-project-space",
-      "owner": "xinyang20",
-      "url": "https://github.com/xinyang20/dsh-project-space",
-      "category": "github-discovery",
-      "description": {
-        "en": "Project reference files and deliverables for DeepSeek Harness."
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "dsh plugin --profile web add dsh-project-space@https://github.com/xinyang20/dsh-project-space/releases/download/v0.3.0/dsh-project-space-0.3.0.tgz",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      },
-      "tarball": "https://github.com/xinyang20/dsh-project-space/releases/download/v0.3.0/dsh-project-space-0.3.0.tgz",
-      "version": "0.3.0"
-    },
-    {
       "name": "dsh-caps-beacon",
       "owner": "xinyang920",
       "url": "https://github.com/xinyang920/dsh-caps-beacon",
@@ -201955,24 +201021,6 @@
       },
       "npm": "@tengxiaohtx/dsh-plugin-hooks-ordering",
       "version": "0.2.0"
-    },
-    {
-      "name": "dsh-user-memory",
-      "owner": "XinzeQing",
-      "url": "https://github.com/XinzeQing/dsh-user-memory",
-      "category": "github-discovery",
-      "description": {
-        "en": "User-authored tiered memory for DeepSeek Harness: must/should rules, user profile, and agent behavior setting, injected as a system-prompt section, plus a host-environment index whose one-line facts are injected while details are read on demand, plus a temporary working set (cross-session handoffs, stage goals, waiting items) that leaves the prompt as soon as it is finished, plus per-conversation 工作流 / 短期目标 picked from chips beside the composer. Chinese graphical panel for viewing and editing all of it. Writes only ever happen when the user asks or saves."
-      },
-      "stars": 3,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add dsh-user-memory@0.9.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T00:24:16.881Z"
-      },
-      "npm": "dsh-user-memory",
-      "version": "0.9.1"
     },
     {
       "name": "dsh-trade-assistant",
@@ -203583,24 +202631,6 @@
       }
     },
     {
-      "name": "@xuezuoys/dsh-prompt-inject",
-      "owner": "XuezuoYS",
-      "url": "https://github.com/XuezuoYS/dsh-prompt-inject",
-      "category": "github-discovery",
-      "description": {
-        "en": "此插件提供图形界面下分组、分模型的 System 和上下文提示词接入，分组设计可有效快捷地同时将多个不同效果的提示词组合分配给不同的模型。"
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @xuezuoys/dsh-prompt-inject@0.3.3",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "@xuezuoys/dsh-prompt-inject",
-      "version": "0.3.3"
-    },
-    {
       "name": "dsh-boot-video",
       "owner": "xufu5438-netizen",
       "url": "https://github.com/xufu5438-netizen/dsh-boot-video",
@@ -203685,24 +202715,6 @@
       }
     },
     {
-      "name": "whalesong-studio",
-      "owner": "xuhao1",
-      "url": "https://github.com/xuhao1/whalesong-studio",
-      "category": "github-discovery",
-      "description": {
-        "en": "Whalesong Studio (鲸歌工坊), a long-form fiction studio for DeepSeek Harness: a showrunner agent and a crew of role agents (continuity, planning, directing, post-production) on the Harness's own agent loop, a dedicated prose model, a story bible, ensemble cast tracking, illustrations, audio drama, motion comics, videos and playable interludes"
-      },
-      "stars": 9,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add whalesong-studio@https://github.com/xuhao1/whalesong-studio/releases/download/v0.1.9/whalesong-studio-0.1.9.tgz",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T22:14:44.569Z"
-      },
-      "tarball": "https://github.com/xuhao1/whalesong-studio/releases/download/v0.1.9/whalesong-studio-0.1.9.tgz",
-      "version": "0.1.9"
-    },
-    {
       "name": "dsh-web-artifact-designer",
       "owner": "xulelenlp",
       "url": "https://github.com/xulelenlp/dsh-web-artifact-designer",
@@ -203719,6 +202731,22 @@
       },
       "npm": "dsh-web-artifact-designer",
       "version": "1.0.0"
+    },
+    {
+      "name": "dsh-lens",
+      "owner": "xulianglong-akk",
+      "url": "https://github.com/xulianglong-akk/dsh-lens",
+      "category": "github-discovery",
+      "description": {
+        "en": "Codex-style element annotation for DeepSeek Harness: workspace-scoped preview, Shift box selection, live style panel, Ctrl+click instant send, cross-page review sent as one message."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-whale-intro",
@@ -206035,6 +205063,22 @@
       }
     },
     {
+      "name": "dsh-sourcebook",
+      "owner": "Yanze-He",
+      "url": "https://github.com/Yanze-He/dsh-sourcebook",
+      "category": "github-discovery",
+      "description": {
+        "en": "Connect DeepSeek Harness to the local Sourcebook Desktop MCP server."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-perf-hud",
       "owner": "yanzhaohui1999",
       "url": "https://github.com/yanzhaohui1999/dsh-perf-hud",
@@ -206531,6 +205575,22 @@
       },
       "tarball": "https://github.com/YE-ZINAN/dsh-wb/releases/download/v1.0.0/dsh-wb-1.0.0.tgz",
       "version": "1.0.0"
+    },
+    {
+      "name": "dsh-restart",
+      "owner": "yeachofly",
+      "url": "https://github.com/yeachofly/dsh-restart",
+      "category": "github-discovery",
+      "description": {
+        "en": "Adds a one-click Restart button to the DeepSeek Harness sidebar that restarts the whole application."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-vibe-coding-prd",
@@ -207147,24 +206207,6 @@
       },
       "npm": "@yfwu2020/dsh-full-view",
       "version": "0.1.7"
-    },
-    {
-      "name": "dsh-opencode-go-second",
-      "owner": "yfwu2020",
-      "url": "https://github.com/yfwu2020/dsh-opencode-go-second",
-      "category": "github-discovery",
-      "description": {
-        "en": "Independent OpenCode Go second connection with decision and embedding tools for DeepSeek Harness"
-      },
-      "stars": 0,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-opencode-go-second@0.5.0",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-opencode-go-second",
-      "version": "0.5.0"
     },
     {
       "name": "@yfwu2020/dsh-recent-sessions",
@@ -209245,24 +208287,6 @@
       }
     },
     {
-      "name": "dsh-pins",
-      "owner": "ylw-ux",
-      "url": "https://github.com/ylw-ux/dsh-pins-fixtool",
-      "category": "github-discovery",
-      "description": {
-        "en": "Pin selected passages from a conversation into a right-sidebar note wall, with jump-back to the source message."
-      },
-      "stars": 5,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-pins@1.4.2",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T12:36:20.355Z"
-      },
-      "npm": "dsh-pins",
-      "version": "1.4.2"
-    },
-    {
       "name": "dsh-browser-bsk",
       "owner": "ylwl1997",
       "url": "https://github.com/ylwl1997/dsh-browser",
@@ -210353,6 +209377,22 @@
       }
     },
     {
+      "name": "dsh-custom-lists",
+      "owner": "youyaemmm-pixel",
+      "url": "https://github.com/youyaemmm-pixel/dsh-custom-lists",
+      "category": "github-discovery",
+      "description": {
+        "en": "自定义列表：来源分类、分层模型导航与 Our Free Model 四类型目录"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
+    },
+    {
       "name": "dsh-bib",
       "owner": "youyli03",
       "url": "https://github.com/youyli03/dsh-bib/tree/master/plugin-pkg",
@@ -210415,24 +209455,6 @@
         "status": "source-only",
         "checkedAt": "2026-10-24T22:29:52.050Z"
       }
-    },
-    {
-      "name": "dsh-free-model",
-      "owner": "YpipaQ",
-      "url": "https://github.com/YpipaQ/dsh-free-model",
-      "category": "github-discovery",
-      "description": {
-        "en": "dsh 插件（DeepSeek Harness / cordis bundle）· 模型接入 —— 把 CodeArts、CodeBuddy / WorkBuddy、LobsterAI、Qoder / Qoder CN、TRAE、Cline、Loomy、Raccoon、MiniMax Code、ZCode、Gemini、OfficeAce、Accio Work 十五个账号渠道接进 dsh 的模型选择器，并保留数据看板、运行日志与本地网关（含局域网中继）。上游 2.1.0 的匿名免费车道、EAC 协付车道、聚合渠道、省 Token、路由、公告/升级/热重载与独立 Web 产品已全部移除。"
-      },
-      "stars": 17,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-free-model@3.4.8",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T06:25:37.615Z"
-      },
-      "npm": "dsh-free-model",
-      "version": "3.4.8"
     },
     {
       "name": "dsh-skin-asuka-p01",
@@ -210520,22 +209542,6 @@
       "discovery": {
         "status": "source-only",
         "checkedAt": "2026-12-18T20:33:16.321Z"
-      }
-    },
-    {
-      "name": "dsh-mem-bridge",
-      "owner": "ystyle",
-      "url": "https://github.com/ystyle/chronomem/tree/master/dsh-mem-bridge",
-      "category": "github-discovery",
-      "description": {
-        "en": "dsh host plugin: automatically record session activity into 忆时塔 (chronomem) — zero-LLM structure layer plus pre-distilled turn/compaction summaries."
-      },
-      "stars": 1,
-      "added": "2026-12-22",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-22T19:21:54.093Z"
       }
     },
     {
@@ -211265,24 +210271,6 @@
         "status": "source-only",
         "checkedAt": "2026-12-30T16:08:03.582Z"
       }
-    },
-    {
-      "name": "dsh-plugin-structured-prompt",
-      "owner": "YuChenLiao",
-      "url": "https://github.com/YuChenLiao/dsh-plugin-structured-prompt",
-      "category": "github-discovery",
-      "description": {
-        "en": "DSH 结构化提示词插件（两个可独立装载的组件）：结构化提示词表单 + 模型可调用的构建工具（可选用模板起步、可选直投子代理），以及提示词库检索（prompts.chat，宿主代发、检索结果不经过构建器）。模板库数据在 src/components/structured/shared/templates.json"
-      },
-      "stars": 18,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add dsh-plugin-structured-prompt@0.6.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "dsh-plugin-structured-prompt",
-      "version": "0.6.1"
     },
     {
       "name": "dsh-plugin-attention-chime",
@@ -214849,24 +213837,6 @@
       "version": "0.1.1"
     },
     {
-      "name": "dsh-remote-agent",
-      "owner": "zbzbhs",
-      "url": "https://github.com/zbzbhs/dsh-remote-agent",
-      "category": "github-discovery",
-      "description": {
-        "en": "把另一台电脑变成你 DSH 的远程 Agent 同事：副机本地持久跑任务、独立 Agent 循环，只回传 handoff 摘要与产物清单，成品按需拉取。"
-      },
-      "stars": 6,
-      "added": "2026-12-29",
-      "install": "dsh plugin --profile web add dsh-remote-agent@0.9.12",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-29T02:59:06.846Z"
-      },
-      "npm": "dsh-remote-agent",
-      "version": "0.9.12"
-    },
-    {
       "name": "dsh-gov-workbench",
       "owner": "zbzbhshs",
       "url": "https://github.com/zbzbhshs/dsh-gov-workbench",
@@ -214899,6 +213869,22 @@
       },
       "npm": "dsh-codex-switch",
       "version": "0.1.0-alpha.8"
+    },
+    {
+      "name": "dsh-download-file",
+      "owner": "zchrissirhcz",
+      "url": "https://github.com/zchrissirhcz/dsh-download-file",
+      "category": "github-discovery",
+      "description": {
+        "en": "下载文件到磁盘的工具插件"
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "",
+      "discovery": {
+        "status": "source-only",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      }
     },
     {
       "name": "dsh-restart-task",
@@ -217013,22 +215999,6 @@
       }
     },
     {
-      "name": "dsh-veripipe",
-      "owner": "zhangyy0423",
-      "url": "https://github.com/zhangyy0423/dsh-veripipe",
-      "category": "github-discovery",
-      "description": {
-        "en": "A DeepSeek Harness plugin: a turn-terminal receipt projection with a fail-closed plan-completion verdict, plus a read-only tool to read it back."
-      },
-      "stars": 0,
-      "added": "2026-12-20",
-      "install": "",
-      "discovery": {
-        "status": "source-only",
-        "checkedAt": "2026-12-20T14:35:23.323Z"
-      }
-    },
-    {
       "name": "dsh-llm-antigravity",
       "owner": "zhangzhangco",
       "url": "https://github.com/zhangzhangco/dsh-llm-antigravity",
@@ -218249,6 +217219,24 @@
       "version": "0.1.3"
     },
     {
+      "name": "dsh-wechat-shot",
+      "owner": "zhenningTech-Cloud",
+      "url": "https://github.com/zhenningTech-Cloud/dsh-wechat-shot",
+      "category": "github-discovery",
+      "description": {
+        "en": "WeChat-style region screenshot button in the DSH composer, with optional hide-current-window capture. Windows only."
+      },
+      "stars": 0,
+      "added": "2027-01-02",
+      "install": "dsh plugin --profile web add dsh-wechat-shot@0.3.0",
+      "discovery": {
+        "status": "published",
+        "checkedAt": "2027-01-02T15:21:53.450Z"
+      },
+      "npm": "dsh-wechat-shot",
+      "version": "0.3.0"
+    },
+    {
       "name": "dsh-collapsible-models",
       "owner": "ZhenXifu",
       "url": "https://github.com/ZhenXifu/dsh-collapsible-models",
@@ -218699,150 +217687,6 @@
         "status": "source-only",
         "checkedAt": "2026-10-11T05:49:50.338Z"
       }
-    },
-    {
-      "name": "@zhiqiangme/dsh-autostart-workbuddy",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/archive/dsh-autostart-workbuddy",
-      "category": "github-discovery",
-      "description": {
-        "en": "（已停止维护，请改用 @zhiqiangme/dsh-magpie）DSH 启动时默认拉起 WorkBuddy2API Panel（misakano7545，127.0.0.1:7863），可切换 Hub；幂等、静默、退出时只停自己拉起的进程。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-autostart-workbuddy@26.11.24",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-autostart-workbuddy",
-      "version": "26.11.24"
-    },
-    {
-      "name": "@zhiqiangme/dsh-magpie",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/archive/dsh-magpie",
-      "category": "github-discovery",
-      "description": {
-        "en": "已停止维护。请使用 Magpie 自带的 DeepSeek Harness 接入功能。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-magpie@26.12.7",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-magpie",
-      "version": "26.12.7"
-    },
-    {
-      "name": "@zhiqiangme/dsh-opencode2api",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/archive/dsh-opencode2api",
-      "category": "github-discovery",
-      "description": {
-        "en": "（已停止更新，请改用 @zhiqiangme/dsh-magpie）随 DSH 启动 opencode2api，支持后端安装更新、模型同步与管理页入口。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-opencode2api@26.10.31",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-opencode2api",
-      "version": "26.10.31"
-    },
-    {
-      "name": "@zhiqiangme/dsh-preset-minimal-prompt",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/archive/dsh-preset-minimal-prompt",
-      "category": "github-discovery",
-      "description": {
-        "en": "（已停止维护，请改用 @zhiqiangme/dsh-presets-zh）精简系统提示词和宿主上下文，保留标准工具、AGENTS.md 与 Skills，自动说明使用中文。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-preset-minimal-prompt@26.11.5",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-preset-minimal-prompt",
-      "version": "26.11.5"
-    },
-    {
-      "name": "@zhiqiangme/dsh-presets-zh",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/archive/dsh-presets-zh",
-      "category": "github-discovery",
-      "description": {
-        "en": "已停止维护。提供中文标准、中文 PTC、中文极简和中文创造四种预设，各模式可独立配置。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-presets-zh@26.12.6",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-presets-zh",
-      "version": "26.12.6"
-    },
-    {
-      "name": "@zhiqiangme/dsh-auto-review",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/dsh-auto-review",
-      "category": "github-discovery",
-      "description": {
-        "en": "为 DSH 自动审查提供图形化模型切换、新会话默认开启自动审查，以及敏感范围过滤、中文拒绝原因、超时保护与拦截询问。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-auto-review@26.12.15",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-auto-review",
-      "version": "26.12.15"
-    },
-    {
-      "name": "@zhiqiangme/dsh-session-defaults",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/dsh-session-defaults",
-      "category": "github-discovery",
-      "description": {
-        "en": "图形化设置新会话的智能体团队协作、默认推理等级和切换模型后的推理偏好。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-session-defaults@26.12.15",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-session-defaults",
-      "version": "26.12.15"
-    },
-    {
-      "name": "@zhiqiangme/dsh-tavily-search",
-      "owner": "zhiqiangme",
-      "url": "https://github.com/zhiqiangme/dsh-plugins/tree/main/dsh-tavily-search",
-      "category": "github-discovery",
-      "description": {
-        "en": "为 DSH 注册 Tavily 网页搜索提供方，兼容旧版搜索接口，API Key 保存在 DSH 凭据库。"
-      },
-      "stars": 4,
-      "added": "2026-12-25",
-      "install": "dsh plugin --profile web add @zhiqiangme/dsh-tavily-search@26.12.15",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-25T00:17:13.851Z"
-      },
-      "npm": "@zhiqiangme/dsh-tavily-search",
-      "version": "26.12.15"
     },
     {
       "name": "@zhitiaojun/dsh-anysearch",
@@ -221829,24 +220673,6 @@
       }
     },
     {
-      "name": "@zouzhipeng/dsh-npm-script",
-      "owner": "zouzhipeng",
-      "url": "https://github.com/zouzhipeng/dsh-npm-script",
-      "category": "github-discovery",
-      "description": {
-        "en": "A floating button for the DeepSeek Harness Web UI that lists every npm script in the workspace grouped by project, runs and stops them with live status, tails captured output, and turns printed http(s) URLs into clickable links."
-      },
-      "stars": 0,
-      "added": "2026-12-21",
-      "install": "dsh plugin --profile web add @zouzhipeng/dsh-npm-script@1.0.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-21T17:56:35.055Z"
-      },
-      "npm": "@zouzhipeng/dsh-npm-script",
-      "version": "1.0.1"
-    },
-    {
       "name": "@zoytown/dsh-avatar",
       "owner": "zoyluoblue",
       "url": "https://github.com/zoyluoblue/deepseek-harness-avatar",
@@ -223087,24 +221913,6 @@
       }
     },
     {
-      "name": "@zyfgood/dsh-a2a",
-      "owner": "zyfgood",
-      "url": "https://github.com/zyfgood/dsh-a2a",
-      "category": "github-discovery",
-      "description": {
-        "en": "DeepSeek Harness 插件：A2A（Agent2Agent）协议双向支持 — 把 DSH agent 暴露为标准 A2A 服务器（Agent Card + JSON-RPC message/send、message/stream SSE、tasks/get、tasks/cancel），并提供 a2a_* 工具让 agent 调用远端 A2A agent"
-      },
-      "stars": 1,
-      "added": "2026-12-24",
-      "install": "dsh plugin --profile web add @zyfgood/dsh-a2a@0.2.1",
-      "discovery": {
-        "status": "published",
-        "checkedAt": "2026-12-24T18:46:03.296Z"
-      },
-      "npm": "@zyfgood/dsh-a2a",
-      "version": "0.2.1"
-    },
-    {
       "name": "dsh-vision-tiler",
       "owner": "zyh20041227",
       "url": "https://github.com/zyh20041227/improved_vision_for_deepseek",
@@ -223670,8 +222478,8 @@
   "discovery": {
     "version": 1,
     "topic": "dsh-plugin",
-    "total": 43652,
-    "checked": 14394,
+    "total": 43661,
+    "checked": 14325,
     "complete": false
   }
 }
